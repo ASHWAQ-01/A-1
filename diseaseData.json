@@ -1,0 +1,3723 @@
+{
+  "diabetes": {
+    "name": "Diabetes Mellitus",
+    "definition": "A group of metabolic diseases characterized by hyperglycemia resulting from defects in insulin secretion, insulin action, or both.",
+    "overview": "Diabetes is a chronic, metabolic disease characterized by elevated levels of blood glucose (or blood sugar), which leads over time to serious damage to the heart, blood vessels, eyes, kidneys, and nerves.",
+    "diagnosis": {
+      "summary": "Diagnosis is based on plasma glucose criteria, either the fasting plasma glucose (FPG) value or the 2-h plasma glucose (2-h PG) value during a 75-g oral glucose tolerance test (OGTT), or A1C criteria.",
+      "goldStandard": "Hemoglobin A1c (HbA1c) ≥ 6.5% or Fasting Plasma Glucose ≥ 126 mg/dL on two separate occasions.",
+      "labs": [
+        "HbA1c: Measure of average blood glucose over 3 months.",
+        "Fasting Plasma Glucose (FPG): ≥ 126 mg/dL indicates diabetes.",
+        "Oral Glucose Tolerance Test (OGTT): ≥ 200 mg/dL at 2 hours.",
+        "C-Peptide: Low/Absent in Type 1; Normal/High in Type 2.",
+        "Autoantibodies (GAD65, IA-2, ZnT8): Positive in Type 1."
+      ],
+      "imaging": [
+        "Fundoscopy: To detect diabetic retinopathy.",
+        "Doppler Ultrasound: To assess peripheral arterial disease (PAD).",
+        "Biothesiometry: To assess sensory loss (neuropathy)."
+      ],
+      "diagnosticCriteria": [
+        "A1c ≥ 6.5%",
+        "FPG ≥ 126 mg/dL (7.0 mmol/L)",
+        "2-h PG ≥ 200 mg/dL (11.1 mmol/L)",
+        "Random PG ≥ 200 mg/dL with classic symptoms of hyperglycemia."
+      ]
+    },
+    "etiology": {
+      "summary": "Varies by type: Autoimmune destruction of beta cells (Type 1) or Insulin resistance combined with relative insulin deficiency (Type 2).",
+      "primary": "Genetics, Obesity (Type 2), Autoimmunity (Type 1).",
+      "secondary": "Pancreatitis, Cystic Fibrosis, Hemochromatosis, Cushing's Syndrome, Drug-induced (Glucocorticoids)."
+    },
+    "types": [
+      {
+        "name": "Type 1 Diabetes",
+        "description": "Autoimmune beta-cell destruction.",
+        "details": "The immune system attacks the insulin-producing beta cells in the pancreas. Results in absolute insulin deficiency. Requires lifelong insulin survival. Typically onset in childhood/adolescence but can occur at any age (LADA)."
+      },
+      {
+        "name": "Type 2 Diabetes",
+        "description": "Insulin resistance with relative deficiency.",
+        "details": "Cells in muscle, fat, and the liver become resistant to insulin. The pancreas initially compensates by producing more insulin, but eventually cannot keep up. Strongly associated with obesity and physical inactivity."
+      },
+      {
+        "name": "Gestational Diabetes (GDM)",
+        "description": "Glucose intolerance during pregnancy.",
+        "details": "Diagnosed in the second or third trimester of pregnancy. Caused by placental hormones blocking insulin action. Increases risk of T2DM for both mother and child later in life."
+      },
+      {
+        "name": "Prediabetes",
+        "description": "High risk state.",
+        "details": "Blood sugar levels are higher than normal but not yet high enough to be diagnosed as type 2 diabetes (A1c 5.7% - 6.4%). Reversible with lifestyle changes."
+      }
+    ],
+    "signsAndSymptoms": [
+      "Polyuria (Excessive urination)",
+      "Polydipsia (Excessive thirst)",
+      "Polyphagia (Excessive hunger)",
+      "Unexplained weight loss (Type 1)",
+      "Blurred vision",
+      "Fatigue",
+      "Slow-healing sores",
+      "Recurrent infections (yeast infections)",
+      "Numbness or tingling in hands/feet (Neuropathy)"
+    ],
+    "pathophysiologySteps": [
+      "**1. Type 1:** T-cell mediated autoimmune destruction of pancreatic beta-cells -> Absolute lack of insulin -> Hyperglycemia -> Lipolysis and Ketogenesis (DKA risk).",
+      "**2. Type 2 (Resistance):** Peripheral tissues (muscle/fat) fail to take up glucose in response to insulin.",
+      "**3. Type 2 (Dysfunction):** Pancreas works harder to secrete insulin (Hyperinsulinemia) -> Beta-cell exhaustion -> Reduced insulin secretion.",
+      "**4. Glucotoxicity:** Chronic high glucose damages blood vessels (microvascular) and nerves (neuropathy)."
+    ],
+    "riskFactors": [
+      "Family History (All types)",
+      "Obesity / Overweight (Type 2)",
+      "Physical Inactivity (Type 2)",
+      "Age > 45 (Type 2)",
+      "Race/Ethnicity (African American, Hispanic, Native American, Asian American)",
+      "History of Gestational Diabetes",
+      "Polycystic Ovary Syndrome (PCOS)"
+    ],
+    "standardTreatment": [
+      {
+        "class": "Insulin (Type 1 & Advanced Type 2)",
+        "drugs": "Basal (Glargine, Degludec), Bolus (Lispro, Aspart)",
+        "dosage": "T1DM: ~0.5 units/kg/day total. T2DM: Start 10 units basal HS."
+      },
+      {
+        "class": "Biguanides (Type 2 First Line)",
+        "drugs": "Metformin",
+        "dosage": "500-2000 mg daily. Decreases hepatic glucose production."
+      },
+      {
+        "class": "SGLT2 Inhibitors (Cardio/Renal Protective)",
+        "drugs": "Empagliflozin, Dapagliflozin",
+        "dosage": "10-25 mg daily. Excretes glucose in urine. Reduces Heart Failure risk."
+      },
+      {
+        "class": "GLP-1 Receptor Agonists",
+        "drugs": "Semaglutide, Liraglutide",
+        "dosage": "Weekly injection or oral. Increases insulin, decreases glucagon, slows gastric emptying."
+      }
+    ],
+    "searchKeywords": ["diabetes", "sugar", "insulin", "type 1", "type 2", "metformin", "ketoacidosis", "hyperglycemia"]
+  },
+
+  "ckd": {
+  "name": "Chronic Kidney Disease (CKD)",
+  "definition": "A progressive and irreversible deterioration of kidney function lasting more than three months, characterized by reduced glomerular filtration rate and impaired fluid, electrolyte, and metabolic balance.",
+  "overview": "Chronic Kidney Disease is a long-term condition in which the kidneys gradually lose their ability to filter waste products and excess fluids from the blood. The disease progresses silently in early stages and may eventually lead to systemic complications and end-stage renal disease requiring dialysis or kidney transplantation.",
+  
+  "diagnosis": {
+    "summary": "Diagnosis is based on persistent reduction in kidney function or evidence of kidney damage for more than three months.",
+    "goldStandard": "Estimated Glomerular Filtration Rate (eGFR) < 60 mL/min/1.73 m² for ≥ 3 months.",
+    "labs": [
+      "Serum creatinine and eGFR",
+      "Blood urea nitrogen (BUN)",
+      "Urine albumin-to-creatinine ratio",
+      "Serum electrolytes (Sodium, Potassium, Calcium, Phosphate)",
+      "Hemoglobin level (for anemia)"
+    ],
+    "imaging": [
+      "Ultrasound kidney: Reduced kidney size, increased echogenicity",
+      "CT or MRI: Structural abnormalities when indicated"
+    ],
+    "diagnosticCriteria": [
+      "eGFR < 60 mL/min/1.73 m² for ≥ 3 months",
+      "Persistent albuminuria (>30 mg/day)",
+      "Structural kidney abnormalities",
+      "History of kidney transplantation"
+    ]
+  },
+
+  "etiology": {
+    "summary": "CKD commonly results from chronic systemic or renal disorders that cause irreversible nephron loss.",
+    "primary": "Diabetes mellitus, Hypertension",
+    "secondary": "Glomerulonephritis, Polycystic kidney disease, Chronic pyelonephritis, Obstructive uropathy, Drug-induced nephrotoxicity (NSAIDs, analgesics)"
+  },
+
+  "types": [
+    {
+      "name": "Stage 1 CKD",
+      "description": "Kidney damage with normal or increased GFR.",
+      "details": "eGFR ≥ 90 mL/min/1.73 m² with evidence of kidney damage such as albuminuria or imaging abnormalities."
+    },
+    {
+      "name": "Stage 2 CKD",
+      "description": "Mild reduction in GFR.",
+      "details": "eGFR 60–89 mL/min/1.73 m² with persistent evidence of kidney damage."
+    },
+    {
+      "name": "Stage 3 CKD",
+      "description": "Moderate reduction in GFR.",
+      "details": "eGFR 30–59 mL/min/1.73 m² associated with anemia, hypertension, and early bone–mineral disorders."
+    },
+    {
+      "name": "Stage 4 CKD",
+      "description": "Severe reduction in GFR.",
+      "details": "eGFR 15–29 mL/min/1.73 m² with significant metabolic disturbances; preparation for renal replacement therapy is required."
+    },
+    {
+      "name": "Stage 5 CKD (End-Stage Renal Disease)",
+      "description": "Kidney failure.",
+      "details": "eGFR < 15 mL/min/1.73 m²; dialysis or kidney transplantation is essential for survival."
+    }
+  ],
+
+  "signsAndSymptoms": [
+    "Often asymptomatic in early stages",
+    "Fatigue and weakness",
+    "Edema of face, legs, and ankles",
+    "Decreased urine output in advanced stages",
+    "Nausea and vomiting",
+    "Pruritus",
+    "Shortness of breath",
+    "Uremic symptoms in late stages"
+  ],
+
+  "pathophysiologySteps": [
+    "Initial nephron injury due to diabetes, hypertension, or inflammation",
+    "Compensatory hyperfiltration of remaining nephrons",
+    "Progressive glomerulosclerosis and interstitial fibrosis",
+    "Decline in GFR with accumulation of uremic toxins",
+    "Development of systemic complications and ESRD"
+  ],
+
+  "riskFactors": [
+    "Diabetes mellitus",
+    "Hypertension",
+    "Family history of kidney disease",
+    "Advanced age",
+    "Obesity",
+    "Smoking",
+    "Long-term use of nephrotoxic drugs"
+  ],
+
+  "complications": [
+    "Anemia",
+    "Hypertension",
+    "Cardiovascular disease",
+    "Chronic kidney–mineral bone disorder",
+    "Hyperkalemia",
+    "Metabolic acidosis",
+    "Fluid overload and pulmonary edema",
+    "Uremic encephalopathy",
+    "Increased risk of infections"
+  ],"chronic_kidney_disease": {
+  "linkedDrugs": {
+    "firstLine": ["Lisinopril", "Losartan"],
+    "avoid": ["Diclofenac", "Ibuprofen"],
+    "doseAdjust": ["Metformin", "Gabapentin"]
+  }
+}
+,
+
+  "standardTreatment": [
+    {
+      "class": "Renin–Angiotensin System Blockers",
+      "drugs": "ACE inhibitors, ARBs",
+      "dosage": "Dose adjusted according to blood pressure and renal function"
+    },
+    {
+      "class": "Diuretics",
+      "drugs": "Furosemide",
+      "dosage": "Used for edema and volume control"
+    },
+    {
+      "class": "Erythropoiesis-Stimulating Agents",
+      "drugs": "Epoetin alfa",
+      "dosage": "Administered based on hemoglobin levels"
+    },
+    {
+      "class": "Renal Replacement Therapy",
+      "drugs": "Hemodialysis, Peritoneal dialysis, Kidney transplantation",
+      "dosage": "Indicated in end-stage renal disease"
+    }
+  ],
+
+  "lifestyleModifications": [
+    "Restriction of dietary sodium",
+    "Protein intake adjusted according to CKD stage",
+    "Adequate blood glucose control in diabetics",
+    "Strict blood pressure control",
+    "Avoidance of NSAIDs and nephrotoxic drugs",
+    "Smoking cessation",
+    "Moderate physical activity as tolerated",
+    "Fluid intake as advised by clinician"
+  ],
+
+  "searchKeywords": [
+    "ckd",
+    "chronic kidney disease",
+    "renal failure",
+    "egfr",
+    "dialysis",
+    "uremia"
+  ]
+},"ihd": {
+  "name": "Ischemic Heart Disease (Coronary Artery Disease)",
+  "definition": "A condition characterized by reduced blood supply to the myocardium due to narrowing or blockage of coronary arteries, resulting in myocardial ischemia.",
+  "overview": "Ischemic Heart Disease occurs when coronary arteries are unable to supply sufficient oxygen-rich blood to the heart muscle. It commonly results from atherosclerosis and can manifest as stable angina, unstable angina, myocardial infarction, or sudden cardiac death.",
+  
+  "diagnosis": {
+    "summary": "Diagnosis is based on clinical presentation, electrocardiographic changes, cardiac biomarkers, and imaging studies.",
+    "goldStandard": "Coronary angiography demonstrating significant coronary artery stenosis.",
+    "labs": [
+      "Cardiac troponin I or T",
+      "CK-MB",
+      "Lipid profile",
+      "Fasting blood glucose / HbA1c",
+      "High-sensitivity C-reactive protein (hs-CRP)"
+    ],
+    "imaging": [
+      "Electrocardiogram (ECG)",
+      "Echocardiography",
+      "Stress testing (TMT / Stress Echo)",
+      "Coronary angiography",
+      "CT coronary angiography"
+    ],
+    "diagnosticCriteria": [
+      "Typical anginal chest pain",
+      "ECG changes (ST depression/elevation, T-wave inversion)",
+      "Elevated cardiac biomarkers (MI)",
+      "Evidence of coronary artery stenosis on imaging"
+    ]
+  },
+
+  "etiology": {
+    "summary": "Primarily caused by atherosclerotic plaque formation in coronary arteries leading to reduced myocardial perfusion.",
+    "primary": "Atherosclerosis",
+    "secondary": "Coronary artery spasm, Thrombosis, Embolism, Severe anemia, Hypotension"
+  },
+
+  "types": [
+    {
+      "name": "Stable Angina",
+      "description": "Predictable chest pain induced by exertion or stress.",
+      "details": "Caused by fixed atherosclerotic narrowing of coronary arteries; relieved by rest or nitrates."
+    },
+    {
+      "name": "Unstable Angina",
+      "description": "Chest pain at rest or with minimal exertion.",
+      "details": "Due to plaque rupture with superimposed thrombosis; part of acute coronary syndrome."
+    },
+    {
+      "name": "Myocardial Infarction",
+      "description": "Irreversible myocardial necrosis due to prolonged ischemia.",
+      "details": "Associated with elevated cardiac biomarkers and ECG changes; may be STEMI or NSTEMI."
+    },
+    {
+      "name": "Silent Ischemia",
+      "description": "Myocardial ischemia without chest pain.",
+      "details": "Common in diabetic and elderly patients; detected incidentally on ECG or stress testing."
+    }
+  ],
+
+  "signsAndSymptoms": [
+    "Chest pain or discomfort (pressure, heaviness)",
+    "Pain radiating to left arm, neck, jaw, or back",
+    "Shortness of breath",
+    "Sweating",
+    "Nausea or vomiting",
+    "Palpitations",
+    "Fatigue",
+    "Syncope (severe cases)"
+  ],
+
+  "pathophysiologySteps": [
+    "Endothelial dysfunction in coronary arteries",
+    "Lipid accumulation and atherosclerotic plaque formation",
+    "Progressive luminal narrowing reducing coronary blood flow",
+    "Plaque rupture with thrombosis (acute events)",
+    "Myocardial ischemia and infarction"
+  ],
+
+  "riskFactors": [
+    "Hypertension",
+    "Diabetes mellitus",
+    "Dyslipidemia",
+    "Smoking",
+    "Obesity",
+    "Sedentary lifestyle",
+    "Family history of premature CAD",
+    "Advanced age"
+  ],
+
+  "complications": [
+    "Myocardial infarction",
+    "Heart failure",
+    "Arrhythmias",
+    "Cardiogenic shock",
+    "Sudden cardiac death",
+    "Papillary muscle rupture",
+    "Ventricular aneurysm"
+  ],
+
+  "standardTreatment": [
+    {
+      "class": "Antiplatelet Agents",
+      "drugs": "Aspirin, Clopidogrel",
+      "dosage": "Low-dose aspirin daily unless contraindicated"
+    },
+    {
+      "class": "Antianginal Agents",
+      "drugs": "Nitrates, Beta-blockers, Calcium channel blockers",
+      "dosage": "Used to relieve angina and reduce myocardial oxygen demand"
+    },
+    {
+      "class": "Statins",
+      "drugs": "Atorvastatin, Rosuvastatin",
+      "dosage": "High-intensity statin therapy recommended"
+    },
+    {
+      "class": "Revascularization",
+      "drugs": "Percutaneous coronary intervention (PCI), CABG",
+      "dosage": "Indicated in severe or refractory disease"
+    }
+  ],
+
+  "lifestyleModifications": [
+    "Smoking cessation",
+    "Low-fat and low-cholesterol diet",
+    "Regular aerobic physical activity",
+    "Weight reduction in overweight individuals",
+    "Blood pressure control",
+    "Optimal glycemic control in diabetics",
+    "Stress management",
+    "Limitation of alcohol intake"
+  ],
+
+  "searchKeywords": [
+    "ischemic heart disease",
+    "coronary artery disease",
+    "angina",
+    "myocardial infarction",
+    "cad",
+    "heart attack"
+  ]
+},"copd": {
+  "name": "Chronic Obstructive Pulmonary Disease (COPD)",
+  "definition": "A chronic, progressive respiratory disease characterized by persistent airflow limitation that is not fully reversible, usually associated with an abnormal inflammatory response of the lungs to noxious particles or gases.",
+  "overview": "Chronic Obstructive Pulmonary Disease is a long-term lung condition that includes chronic bronchitis and emphysema. It is most commonly caused by cigarette smoking and results in airflow obstruction, impaired gas exchange, and progressive respiratory failure if untreated.",
+  
+  "diagnosis": {
+    "summary": "Diagnosis is confirmed by spirometry demonstrating persistent airflow limitation.",
+    "goldStandard": "Post-bronchodilator FEV1/FVC ratio < 0.70 on spirometry.",
+    "labs": [
+      "Arterial blood gas analysis (advanced disease)",
+      "Complete blood count (polycythemia or anemia)",
+      "Alpha-1 antitrypsin level (young patients or non-smokers)"
+    ],
+    "imaging": [
+      "Chest X-ray: Hyperinflated lungs, flattened diaphragm",
+      "CT chest: Emphysematous changes and bullae"
+    ],
+    "diagnosticCriteria": [
+      "Chronic respiratory symptoms (dyspnea, cough)",
+      "Risk factor exposure (smoking, biomass fuel)",
+      "Spirometry-confirmed airflow obstruction"
+    ]
+  },
+
+  "etiology": {
+    "summary": "COPD results from chronic exposure to inhaled irritants causing airway inflammation and parenchymal destruction.",
+    "primary": "Cigarette smoking",
+    "secondary": "Biomass fuel exposure, Occupational dust and chemicals, Air pollution, Alpha-1 antitrypsin deficiency"
+  },
+
+  "types": [
+    {
+      "name": "Chronic Bronchitis",
+      "description": "Productive cough for at least three months in two consecutive years.",
+      "details": "Characterized by airway inflammation, mucus hypersecretion, and recurrent respiratory infections."
+    },
+    {
+      "name": "Emphysema",
+      "description": "Destruction of alveolar walls leading to air trapping.",
+      "details": "Results in reduced surface area for gas exchange and progressive breathlessness."
+    }
+  ],
+
+  "signsAndSymptoms": [
+    "Progressive shortness of breath",
+    "Chronic cough",
+    "Sputum production",
+    "Wheezing",
+    "Chest tightness",
+    "Fatigue",
+    "Frequent respiratory infections",
+    "Weight loss in advanced disease"
+  ],
+
+  "pathophysiologySteps": [
+    "Chronic exposure to inhaled irritants",
+    "Persistent airway inflammation",
+    "Mucus hypersecretion and airway narrowing",
+    "Destruction of alveolar walls",
+    "Air trapping and impaired gas exchange"
+  ],
+
+  "riskFactors": [
+    "Cigarette smoking",
+    "Passive smoking",
+    "Biomass fuel exposure",
+    "Occupational exposure to dust and chemicals",
+    "Air pollution",
+    "Genetic susceptibility"
+  ],
+
+  "complications": [
+    "Acute exacerbations",
+    "Respiratory failure",
+    "Pulmonary hypertension",
+    "Cor pulmonale",
+    "Secondary polycythemia",
+    "Recurrent pneumonia",
+    "Reduced quality of life"
+  ],
+
+  "standardTreatment": [
+    {
+      "class": "Bronchodilators",
+      "drugs": "Short-acting and long-acting beta-agonists, Anticholinergics",
+      "dosage": "Inhaled therapy as first-line management"
+    },
+    {
+      "class": "Inhaled Corticosteroids",
+      "drugs": "Budesonide, Fluticasone",
+      "dosage": "Used in patients with frequent exacerbations"
+    },
+    {
+      "class": "Systemic Corticosteroids",
+      "drugs": "Prednisolone",
+      "dosage": "Short courses during acute exacerbations"
+    },
+    {
+      "class": "Oxygen Therapy",
+      "drugs": "Long-term oxygen therapy",
+      "dosage": "Indicated in chronic hypoxemia"
+    }
+  ],
+
+  "lifestyleModifications": [
+    "Complete smoking cessation",
+    "Avoidance of air pollutants and occupational irritants",
+    "Regular pulmonary rehabilitation",
+    "Vaccination against influenza and pneumococcus",
+    "Adequate nutrition",
+    "Breathing exercises",
+    "Physical activity as tolerated"
+  ],
+
+  "searchKeywords": [
+    "copd",
+    "chronic obstructive pulmonary disease",
+    "chronic bronchitis",
+    "emphysema",
+    "smoking-related lung disease"
+  ]
+
+},"stroke": {
+  "name": "Cerebrovascular Accident (Stroke)",
+  "definition": "A sudden neurological deficit caused by interruption of blood supply to the brain due to ischemia or hemorrhage, resulting in focal or global brain dysfunction.",
+  "overview": "Stroke is a major cause of death and long-term disability worldwide. It occurs when cerebral blood flow is compromised, leading to neuronal injury. Early recognition and timely management are critical to reduce mortality and permanent neurological damage.",
+  
+  "diagnosis": {
+    "summary": "Diagnosis is based on clinical presentation supported by neuroimaging to differentiate ischemic and hemorrhagic stroke.",
+    "goldStandard": "Non-contrast CT scan or MRI brain to confirm stroke type and location.",
+    "labs": [
+      "Blood glucose",
+      "Complete blood count",
+      "Coagulation profile (PT/INR, aPTT)",
+      "Serum electrolytes",
+      "Lipid profile"
+    ],
+    "imaging": [
+      "Non-contrast CT brain",
+      "MRI brain with diffusion-weighted imaging",
+      "CT or MR angiography",
+      "Carotid Doppler ultrasound"
+    ],
+    "diagnosticCriteria": [
+      "Sudden onset focal neurological deficit",
+      "Imaging evidence of cerebral infarction or hemorrhage",
+      "Exclusion of stroke mimics (hypoglycemia, seizure)"
+    ]
+  },
+
+  "etiology": {
+    "summary": "Stroke results from vascular occlusion or rupture leading to cerebral ischemia or bleeding.",
+    "primary": "Atherosclerosis, Hypertension",
+    "secondary": "Cardioembolism (atrial fibrillation), Small vessel disease, Cerebral aneurysm, Arteriovenous malformation"
+  },
+
+  "types": [
+    {
+      "name": "Ischemic Stroke",
+      "description": "Stroke caused by obstruction of cerebral blood flow.",
+      "details": "Accounts for approximately 80–85% of strokes; caused by thrombosis or embolism."
+    },
+    {
+      "name": "Hemorrhagic Stroke",
+      "description": "Stroke caused by rupture of a blood vessel.",
+      "details": "Includes intracerebral hemorrhage and subarachnoid hemorrhage; commonly associated with hypertension or aneurysm."
+    },
+    {
+      "name": "Transient Ischemic Attack (TIA)",
+      "description": "Transient neurological deficit without permanent infarction.",
+      "details": "Symptoms resolve within 24 hours; a strong predictor of future stroke."
+    }
+  ],
+
+  "signsAndSymptoms": [
+    "Sudden weakness or numbness of face, arm, or leg",
+    "Difficulty speaking or understanding speech",
+    "Sudden loss of vision",
+    "Dizziness or loss of balance",
+    "Severe headache (hemorrhagic stroke)",
+    "Confusion",
+    "Loss of consciousness (severe cases)"
+  ],
+
+  "pathophysiologySteps": [
+    "Vascular occlusion or rupture",
+    "Reduction or cessation of cerebral blood flow",
+    "Neuronal ischemia and energy failure",
+    "Cellular edema and excitotoxicity",
+    "Irreversible neuronal injury and infarction"
+  ],
+
+  "riskFactors": [
+    "Hypertension",
+    "Diabetes mellitus",
+    "Atrial fibrillation",
+    "Dyslipidemia",
+    "Smoking",
+    "Obesity",
+    "Sedentary lifestyle",
+    "Advanced age"
+  ],
+
+  "complications": [
+    "Permanent neurological deficits",
+    "Paralysis or hemiplegia",
+    "Speech and swallowing disorders",
+    "Cognitive impairment and dementia",
+    "Aspiration pneumonia",
+    "Depression",
+    "Recurrent stroke"
+  ],
+
+  "standardTreatment": [
+    {
+      "class": "Thrombolytic Therapy",
+      "drugs": "Alteplase (tPA)",
+      "dosage": "Administered within therapeutic window for ischemic stroke"
+    },
+    {
+      "class": "Antiplatelet Agents",
+      "drugs": "Aspirin, Clopidogrel",
+      "dosage": "Initiated after exclusion of hemorrhage"
+    },
+    {
+      "class": "Anticoagulants",
+      "drugs": "Warfarin, DOACs",
+      "dosage": "Used in cardioembolic stroke prevention"
+    },
+    {
+      "class": "Rehabilitation Therapy",
+      "drugs": "Physiotherapy, Speech therapy",
+      "dosage": "Long-term functional recovery and disability reduction"
+    }
+  ],
+
+  "lifestyleModifications": [
+    "Strict blood pressure control",
+    "Smoking cessation",
+    "Healthy low-salt and low-fat diet",
+    "Regular physical activity",
+    "Weight management",
+    "Optimal glycemic control",
+    "Limitation of alcohol intake",
+    "Adherence to secondary prevention medications"
+  ],
+
+  "searchKeywords": [
+    "stroke",
+    "cerebrovascular accident",
+    "ischemic stroke",
+    "hemorrhagic stroke",
+    "tia",
+    "brain attack"
+  ]
+},"pud": {
+  "name": "Peptic Ulcer Disease (PUD)",
+  "definition": "A chronic gastrointestinal disorder characterized by a localized breach in the gastric or duodenal mucosa that extends through the muscularis mucosae due to the damaging effects of gastric acid and pepsin.",
+  "overview": "Peptic Ulcer Disease occurs due to an imbalance between aggressive factors such as gastric acid, pepsin, Helicobacter pylori infection, and NSAIDs, and protective mechanisms like mucus, bicarbonate, and prostaglandins. Ulcers most commonly develop in the stomach or duodenum and may remain asymptomatic or present with life-threatening complications.",
+  
+  "diagnosis": {
+    "summary": "Diagnosis is based on clinical features and confirmed by endoscopic visualization of the ulcer with evaluation for Helicobacter pylori infection.",
+    "goldStandard": "Upper gastrointestinal endoscopy with biopsy for gastric ulcers.",
+    "labs": [
+      "Helicobacter pylori testing (urea breath test, stool antigen, biopsy)",
+      "Complete blood count (for anemia)",
+      "Stool occult blood test",
+      "Serum gastrin level (suspected Zollinger–Ellison syndrome)"
+    ],
+    "imaging": [
+      "Upper gastrointestinal endoscopy",
+      "Barium meal study (if endoscopy unavailable)",
+      "CT abdomen (suspected perforation or penetration)"
+    ],
+    "diagnosticCriteria": [
+      "Endoscopic evidence of ulcer crater",
+      "Positive Helicobacter pylori test",
+      "NSAID exposure history",
+      "Exclusion of malignancy in gastric ulcers"
+    ]
+  },
+
+  "etiology": {
+    "summary": "PUD arises from increased acid-peptic activity or impaired mucosal defense.",
+    "primary": "Helicobacter pylori infection",
+    "secondary": "NSAIDs, aspirin, smoking, alcohol, corticosteroids, severe physiological stress, Zollinger–Ellison syndrome"
+  },
+
+  "types": [
+    {
+      "name": "Gastric Ulcer",
+      "description": "Ulcer located in the stomach lining.",
+      "details": "Pain typically worsens after meals; associated with normal or reduced acid secretion; requires biopsy to exclude malignancy."
+    },
+    {
+      "name": "Duodenal Ulcer",
+      "description": "Ulcer located in the proximal duodenum.",
+      "details": "Pain is relieved by meals and recurs at night; associated with increased acid secretion and strong Helicobacter pylori association."
+    },
+    {
+      "name": "NSAID-Induced Ulcer",
+      "description": "Ulcer caused by inhibition of prostaglandin synthesis.",
+      "details": "Results from reduced mucus and bicarbonate secretion; ulcers may be asymptomatic and present with bleeding."
+    },
+    {
+      "name": "Stress-Related Mucosal Disease",
+      "description": "Acute superficial gastric erosions in critically ill patients.",
+      "details": "Occurs in burns, trauma, sepsis, intracranial injury, or mechanical ventilation; high risk of bleeding."
+    },
+    {
+      "name": "Zollinger–Ellison Syndrome",
+      "description": "Ulcer disease caused by gastrin-secreting tumors.",
+      "details": "Marked hypergastrinemia leads to severe acid hypersecretion; multiple, refractory, and recurrent ulcers are common."
+    },
+    {
+      "name": "Refractory Peptic Ulcer",
+      "description": "Ulcer that fails to heal after adequate therapy.",
+      "details": "Defined as non-healing after 8–12 weeks of PPI therapy; causes include persistent H. pylori infection, NSAID use, or malignancy."
+    },
+    {
+      "name": "Penetrating Ulcer",
+      "description": "Ulcer that erodes into adjacent organs.",
+      "details": "Commonly penetrates pancreas or liver; presents with severe, persistent pain radiating to the back."
+    },
+    {
+      "name": "Bleeding Ulcer",
+      "description": "Ulcer complicated by hemorrhage.",
+      "details": "Presents with hematemesis or melena; may cause hypovolemic shock and requires urgent intervention."
+    },
+    {
+      "name": "Perforated Ulcer",
+      "description": "Ulcer resulting in full-thickness gastric or duodenal wall rupture.",
+      "details": "Leads to sudden severe abdominal pain and peritonitis; surgical emergency."
+    }
+  ],
+
+  "signsAndSymptoms": [
+    "Epigastric burning or gnawing pain",
+    "Pain related to meals",
+    "Nocturnal pain",
+    "Nausea and vomiting",
+    "Early satiety and bloating",
+    "Weight loss",
+    "Melena",
+    "Hematemesis"
+  ],
+
+  "pathophysiologySteps": [
+    "Helicobacter pylori colonization or NSAID exposure",
+    "Inhibition of prostaglandin-mediated mucosal defense",
+    "Increased gastric acid and pepsin activity",
+    "Mucosal inflammation and erosion",
+    "Ulcer crater formation",
+    "Development of complications such as bleeding or perforation"
+  ],
+
+  "riskFactors": [
+    "Helicobacter pylori infection",
+    "Chronic NSAID or aspirin use",
+    "Smoking",
+    "Alcohol intake",
+    "Advanced age",
+    "Severe physiological stress",
+    "Family history of PUD"
+  ],
+
+  "complications": [
+    "Upper gastrointestinal bleeding",
+    "Perforation and peritonitis",
+    "Gastric outlet obstruction",
+    "Penetration into adjacent organs",
+    "Iron deficiency anemia",
+    "Malignant transformation of gastric ulcers"
+  ],
+
+  "standardTreatment": [
+    {
+      "class": "Proton Pump Inhibitors",
+      "drugs": "Omeprazole, Pantoprazole, Esomeprazole",
+      "dosage": "Once or twice daily for 4–8 weeks"
+    },
+    {
+      "class": "Helicobacter pylori Eradication Therapy",
+      "drugs": "PPI + Amoxicillin + Clarithromycin / Metronidazole",
+      "dosage": "10–14 days"
+    },
+    {
+      "class": "H2 Receptor Antagonists",
+      "drugs": "Famotidine",
+      "dosage": "Alternative to PPIs"
+    },
+    {
+      "class": "Mucosal Protective Agents",
+      "drugs": "Sucralfate, Misoprostol",
+      "dosage": "Adjunctive therapy"
+    }
+  ],
+
+  "lifestyleModifications": [
+    "Avoid NSAIDs and aspirin unless prescribed",
+    "Smoking cessation",
+    "Avoid alcohol and caffeine",
+    "Eat small, frequent meals",
+    "Avoid spicy and irritant foods",
+    "Stress reduction",
+    "Strict compliance with eradication therapy"
+  ],
+
+  "searchKeywords": [
+    "peptic ulcer disease",
+    "pud",
+    "gastric ulcer",
+    "duodenal ulcer",
+    "nsaid ulcer",
+    "zollinger ellison syndrome",
+    "bleeding ulcer"
+  ]
+},"rheumatoid_arthritis": {
+  "name": "Rheumatoid Arthritis (RA)",
+  "definition": "A chronic, systemic autoimmune inflammatory disorder primarily affecting synovial joints, leading to progressive joint destruction, deformity, and disability.",
+  "overview": "Rheumatoid Arthritis is characterized by persistent synovial inflammation that results in cartilage damage, bone erosion, and joint deformity. It commonly presents as a symmetrical polyarthritis and may involve extra-articular organs such as the lungs, heart, eyes, skin, and blood vessels. Early diagnosis and aggressive treatment are essential to prevent irreversible joint damage.",
+  
+  "diagnosis": {
+    "summary": "Diagnosis is based on clinical features, serological markers, inflammatory parameters, and imaging findings.",
+    "goldStandard": "ACR/EULAR 2010 Classification Criteria for Rheumatoid Arthritis.",
+    "labs": [
+      "Rheumatoid factor (RF)",
+      "Anti-cyclic citrullinated peptide antibodies (Anti-CCP)",
+      "Erythrocyte sedimentation rate (ESR)",
+      "C-reactive protein (CRP)",
+      "Complete blood count (anemia of chronic disease)"
+    ],
+    "imaging": [
+      "X-ray of affected joints",
+      "Ultrasound joints (synovitis, effusion)",
+      "MRI joints (early erosions and inflammation)"
+    ],
+    "diagnosticCriteria": [
+      "Symmetric inflammatory polyarthritis",
+      "Morning stiffness lasting > 1 hour",
+      "Positive RF or Anti-CCP antibodies",
+      "Elevated ESR or CRP",
+      "Imaging evidence of joint erosion"
+    ]
+  },
+
+  "etiology": {
+    "summary": "RA develops due to immune-mediated synovial inflammation triggered by genetic susceptibility and environmental factors.",
+    "primary": "Autoimmune dysregulation",
+    "secondary": "Genetic predisposition (HLA-DR4), smoking, infections, hormonal factors"
+  },
+
+  "types": [
+    {
+      "name": "Seropositive Rheumatoid Arthritis",
+      "description": "RA with positive rheumatoid factor or Anti-CCP antibodies.",
+      "details": "Associated with more severe disease, rapid progression, extra-articular manifestations, and worse prognosis."
+    },
+    {
+      "name": "Seronegative Rheumatoid Arthritis",
+      "description": "RA without detectable RF or Anti-CCP antibodies.",
+      "details": "Typically milder disease but still capable of causing significant joint damage."
+    },
+    {
+      "name": "Early Rheumatoid Arthritis",
+      "description": "RA diagnosed within the first 6 months of symptom onset.",
+      "details": "Represents a critical therapeutic window where early DMARD therapy can induce remission."
+    },
+    {
+      "name": "Established Rheumatoid Arthritis",
+      "description": "RA with disease duration more than 6 months.",
+      "details": "Often associated with structural joint damage and functional impairment."
+    },
+    {
+      "name": "Severe Rheumatoid Arthritis",
+      "description": "Aggressive form with rapid joint destruction.",
+      "details": "Characterized by high disease activity, erosions, deformities, and systemic involvement."
+    },
+    {
+      "name": "Extra-Articular Rheumatoid Arthritis",
+      "description": "RA involving organs beyond joints.",
+      "details": "Includes rheumatoid nodules, interstitial lung disease, vasculitis, pericarditis, and ocular inflammation."
+    },
+    {
+      "name": "Juvenile-Onset Rheumatoid Arthritis",
+      "description": "RA beginning in childhood or adolescence.",
+      "details": "May present differently from adult RA and overlaps with juvenile idiopathic arthritis."
+    },
+    {
+      "name": "Remission-Phase Rheumatoid Arthritis",
+      "description": "RA with minimal or no active inflammation.",
+      "details": "Achieved through effective DMARD or biologic therapy but requires continuous monitoring."
+    }
+  ],
+
+  "signsAndSymptoms": [
+    "Symmetrical joint pain and swelling",
+    "Morning stiffness lasting more than one hour",
+    "Fatigue and malaise",
+    "Low-grade fever",
+    "Loss of appetite",
+    "Joint deformities in advanced disease",
+    "Reduced range of motion"
+  ],
+
+  "pathophysiologySteps": [
+    "Autoimmune activation against synovial antigens",
+    "Synovial membrane inflammation (synovitis)",
+    "Pannus formation and cartilage destruction",
+    "Bone erosion due to osteoclast activation",
+    "Joint deformity and functional disability"
+  ],
+
+  "riskFactors": [
+    "Female gender",
+    "Genetic predisposition (HLA-DR4)",
+    "Smoking",
+    "Obesity",
+    "Family history of autoimmune disease",
+    "Hormonal influences"
+  ],
+
+  "complications": [
+    "Joint deformities and disability",
+    "Rheumatoid nodules",
+    "Interstitial lung disease",
+    "Cardiovascular disease",
+    "Vasculitis",
+    "Osteoporosis",
+    "Depression and reduced quality of life"
+  ],
+
+  "standardTreatment": [
+    {
+      "class": "Conventional DMARDs",
+      "drugs": "Methotrexate, Sulfasalazine, Leflunomide",
+      "dosage": "Methotrexate weekly as first-line therapy"
+    },
+    {
+      "class": "Biologic DMARDs",
+      "drugs": "Adalimumab, Etanercept, Infliximab",
+      "dosage": "Used in moderate to severe disease"
+    },
+    {
+      "class": "Targeted Synthetic DMARDs",
+      "drugs": "Tofacitinib, Baricitinib",
+      "dosage": "Oral agents for refractory cases"
+    },
+    {
+      "class": "Glucocorticoids",
+      "drugs": "Prednisolone",
+      "dosage": "Short-term use for flare control"
+    }
+  ],
+
+  "lifestyleModifications": [
+    "Regular low-impact exercise",
+    "Smoking cessation",
+    "Weight management",
+    "Joint protection techniques",
+    "Balanced anti-inflammatory diet",
+    "Stress management",
+    "Adherence to long-term therapy and follow-up"
+  ],
+
+  "searchKeywords": [
+    "rheumatoid arthritis",
+    "ra",
+    "autoimmune arthritis",
+    "inflammatory polyarthritis",
+    "synovitis"
+  ]
+},"hypothyroidism": {
+  "name": "Hypothyroidism",
+  "definition": "A clinical syndrome resulting from deficient production or action of thyroid hormones, leading to a generalized slowing of metabolic processes.",
+  "overview": "Hypothyroidism is a common endocrine disorder characterized by reduced levels of circulating thyroid hormones (T3 and T4). It may result from intrinsic thyroid gland failure, pituitary or hypothalamic dysfunction, or impaired peripheral hormone action. The condition can affect nearly every organ system and ranges from subclinical disease to life-threatening myxedema coma.",
+  
+  "diagnosis": {
+    "summary": "Diagnosis is established by biochemical assessment of thyroid function tests.",
+    "goldStandard": "Elevated serum TSH with low free T4 levels.",
+    "labs": [
+      "Serum TSH",
+      "Free T4",
+      "Free T3 (advanced cases)",
+      "Anti-thyroid peroxidase (Anti-TPO) antibodies",
+      "Anti-thyroglobulin antibodies",
+      "Lipid profile (hypercholesterolemia)"
+    ],
+    "imaging": [
+      "Thyroid ultrasound (autoimmune or nodular disease)",
+      "MRI pituitary (suspected secondary hypothyroidism)"
+    ],
+    "diagnosticCriteria": [
+      "Elevated TSH with low free T4 (primary hypothyroidism)",
+      "Low or normal TSH with low free T4 (secondary hypothyroidism)",
+      "Positive thyroid autoantibodies in autoimmune disease"
+    ]
+  },
+
+  "etiology": {
+    "summary": "Hypothyroidism arises from failure of thyroid hormone synthesis, secretion, or action.",
+    "primary": "Autoimmune thyroiditis (Hashimoto’s thyroiditis)",
+    "secondary": "Iodine deficiency, thyroid surgery, radioiodine therapy, pituitary or hypothalamic disorders, drugs (amiodarone, lithium)"
+  },
+
+  "types": [
+    {
+      "name": "Primary Hypothyroidism",
+      "description": "Hypothyroidism due to intrinsic thyroid gland dysfunction.",
+      "details": "Characterized by elevated TSH and low T4; most commonly caused by Hashimoto’s thyroiditis."
+    },
+    {
+      "name": "Secondary Hypothyroidism",
+      "description": "Hypothyroidism due to pituitary failure.",
+      "details": "Low or inappropriately normal TSH with low T4; associated with pituitary tumors or surgery."
+    },
+    {
+      "name": "Tertiary Hypothyroidism",
+      "description": "Hypothyroidism due to hypothalamic dysfunction.",
+      "details": "Caused by deficient TRH secretion; rare and difficult to differentiate from secondary hypothyroidism."
+    },
+    {
+      "name": "Subclinical Hypothyroidism",
+      "description": "Biochemical hypothyroidism without overt symptoms.",
+      "details": "Elevated TSH with normal T4; may progress to overt hypothyroidism."
+    },
+    {
+      "name": "Congenital Hypothyroidism",
+      "description": "Thyroid hormone deficiency present at birth.",
+      "details": "Caused by thyroid dysgenesis or dyshormonogenesis; early detection prevents intellectual disability."
+    },
+    {
+      "name": "Iatrogenic Hypothyroidism",
+      "description": "Hypothyroidism due to medical intervention.",
+      "details": "Occurs after thyroidectomy, radioiodine therapy, or excessive antithyroid drug use."
+    },
+    {
+      "name": "Drug-Induced Hypothyroidism",
+      "description": "Hypothyroidism caused by medications.",
+      "details": "Common drugs include amiodarone, lithium, interferon, and tyrosine kinase inhibitors."
+    },
+    {
+      "name": "Central Hypothyroidism",
+      "description": "Combined secondary and tertiary hypothyroidism.",
+      "details": "Associated with other pituitary hormone deficiencies."
+    },
+    {
+      "name": "Myxedema Coma",
+      "description": "Severe, life-threatening hypothyroidism.",
+      "details": "Characterized by hypothermia, altered mental status, bradycardia, and respiratory depression; medical emergency."
+    }
+  ],
+
+  "signsAndSymptoms": [
+    "Fatigue and lethargy",
+    "Cold intolerance",
+    "Weight gain",
+    "Constipation",
+    "Dry coarse skin",
+    "Hair loss",
+    "Bradycardia",
+    "Menstrual irregularities",
+    "Depression and cognitive slowing"
+  ],
+
+  "pathophysiologySteps": [
+    "Reduced synthesis or secretion of thyroid hormones",
+    "Decreased basal metabolic rate",
+    "Accumulation of glycosaminoglycans in tissues",
+    "Reduced cardiac output and slowed gastrointestinal motility",
+    "Multisystem metabolic slowing"
+  ],
+
+  "riskFactors": [
+    "Female gender",
+    "Autoimmune diseases",
+    "Family history of thyroid disorders",
+    "Iodine deficiency or excess",
+    "Postpartum state",
+    "Previous thyroid surgery or irradiation"
+  ],
+
+  "complications": [
+    "Myxedema coma",
+    "Cardiovascular disease",
+    "Hyperlipidemia",
+    "Infertility",
+    "Peripheral neuropathy",
+    "Hyponatremia",
+    "Depression and cognitive impairment"
+  ],
+
+  "standardTreatment": [
+    {
+      "class": "Thyroid Hormone Replacement",
+      "drugs": "Levothyroxine",
+      "dosage": "Individualized dosing based on TSH levels and clinical response"
+    }
+  ],
+
+  "lifestyleModifications": [
+    "Strict adherence to thyroid hormone therapy",
+    "Regular monitoring of thyroid function tests",
+    "Adequate dietary iodine intake",
+    "Avoidance of interfering drugs or supplements",
+    "Balanced diet and regular physical activity",
+    "Patient education on lifelong treatment"
+  ],
+
+  "searchKeywords": [
+    "hypothyroidism",
+    "hashimoto thyroiditis",
+    "low thyroid",
+    "subclinical hypothyroidism",
+    "myxedema"
+  ]
+},"liver_cirrhosis": {
+  "name": "Liver Cirrhosis",
+  "definition": "A chronic, progressive liver disease characterized by diffuse hepatic fibrosis and regenerative nodule formation, leading to distortion of normal liver architecture and impaired hepatic function.",
+  "overview": "Liver Cirrhosis represents the end stage of chronic liver disease resulting from sustained hepatic injury. Progressive fibrosis disrupts normal blood flow and hepatocyte function, causing portal hypertension and liver insufficiency. Cirrhosis may remain compensated for years before progressing to decompensated disease with life-threatening complications.",
+  
+  "diagnosis": {
+    "summary": "Diagnosis is based on clinical features, laboratory abnormalities, imaging findings, and histological confirmation when required.",
+    "goldStandard": "Liver biopsy demonstrating fibrosis and regenerative nodules.",
+    "labs": [
+      "Liver function tests (AST, ALT, ALP, bilirubin)",
+      "Serum albumin",
+      "Prothrombin time / INR",
+      "Platelet count (thrombocytopenia)",
+      "Serologic tests for viral hepatitis"
+    ],
+    "imaging": [
+      "Ultrasound abdomen (nodular liver, splenomegaly, ascites)",
+      "CT or MRI abdomen",
+      "Transient elastography (FibroScan)"
+    ],
+    "diagnosticCriteria": [
+      "Clinical features of chronic liver disease",
+      "Laboratory evidence of hepatic dysfunction",
+      "Imaging showing cirrhotic liver morphology",
+      "Histological confirmation when necessary"
+    ]
+  },
+
+  "etiology": {
+    "summary": "Cirrhosis develops due to chronic hepatocellular injury and sustained inflammation leading to fibrosis.",
+    "primary": "Chronic alcohol consumption, Chronic viral hepatitis (HBV, HCV)",
+    "secondary": "Non-alcoholic fatty liver disease (NAFLD), Autoimmune hepatitis, Biliary diseases, Metabolic disorders, Drug-induced liver injury"
+  },
+
+  "types": [
+    {
+      "name": "Alcoholic Cirrhosis",
+      "description": "Cirrhosis due to chronic alcohol intake.",
+      "details": "Results from long-term ethanol toxicity causing steatosis, hepatitis, fibrosis, and cirrhosis."
+    },
+    {
+      "name": "Post-Hepatitic Cirrhosis",
+      "description": "Cirrhosis following chronic viral hepatitis.",
+      "details": "Commonly associated with hepatitis B and C infections; high risk of hepatocellular carcinoma."
+    },
+    {
+      "name": "Non-Alcoholic Steatohepatitis (NASH) Cirrhosis",
+      "description": "Cirrhosis secondary to metabolic fatty liver disease.",
+      "details": "Associated with obesity, diabetes, dyslipidemia, and insulin resistance."
+    },
+    {
+      "name": "Biliary Cirrhosis",
+      "description": "Cirrhosis due to chronic cholestasis.",
+      "details": "Includes primary biliary cholangitis and secondary biliary obstruction."
+    },
+    {
+      "name": "Cardiac Cirrhosis",
+      "description": "Cirrhosis caused by chronic right-sided heart failure.",
+      "details": "Results from prolonged hepatic congestion and hypoxia."
+    },
+    {
+      "name": "Cryptogenic Cirrhosis",
+      "description": "Cirrhosis with no identifiable cause.",
+      "details": "Often represents burned-out NASH or occult metabolic disease."
+    },
+    {
+      "name": "Compensated Cirrhosis",
+      "description": "Cirrhosis without major complications.",
+      "details": "Patients may be asymptomatic with preserved liver function."
+    },
+    {
+      "name": "Decompensated Cirrhosis",
+      "description": "Cirrhosis with clinical complications.",
+      "details": "Characterized by ascites, variceal bleeding, encephalopathy, or jaundice."
+    },
+    {
+      "name": "Secondary Biliary Cirrhosis",
+      "description": "Cirrhosis due to prolonged bile duct obstruction.",
+      "details": "Caused by gallstones, strictures, or tumors obstructing bile flow."
+    }
+  ],
+
+  "signsAndSymptoms": [
+    "Fatigue and weakness",
+    "Anorexia and weight loss",
+    "Jaundice",
+    "Ascites",
+    "Peripheral edema",
+    "Easy bruising and bleeding",
+    "Spider angiomas",
+    "Palmar erythema",
+    "Confusion in advanced disease"
+  ],
+
+  "pathophysiologySteps": [
+    "Chronic hepatic injury and inflammation",
+    "Activation of hepatic stellate cells",
+    "Progressive collagen deposition and fibrosis",
+    "Formation of regenerative nodules",
+    "Distortion of hepatic architecture",
+    "Development of portal hypertension and liver failure"
+  ],
+
+  "riskFactors": [
+    "Chronic alcohol consumption",
+    "Chronic viral hepatitis",
+    "Obesity and metabolic syndrome",
+    "Diabetes mellitus",
+    "Autoimmune liver disease",
+    "Long-term hepatotoxic drug exposure"
+  ],
+
+  "complications": [
+    "Portal hypertension",
+    "Ascites",
+    "Esophageal and gastric varices",
+    "Hepatic encephalopathy",
+    "Hepatorenal syndrome",
+    "Spontaneous bacterial peritonitis",
+    "Hepatocellular carcinoma",
+    "Coagulopathy"
+  ],
+
+  "standardTreatment": [
+    {
+      "class": "Etiology-Specific Therapy",
+      "drugs": "Antivirals, Alcohol cessation, Immunosuppressants",
+      "dosage": "Based on underlying cause"
+    },
+    {
+      "class": "Diuretics",
+      "drugs": "Spironolactone, Furosemide",
+      "dosage": "Used for ascites management"
+    },
+    {
+      "class": "Non-Selective Beta-Blockers",
+      "drugs": "Propranolol, Nadolol",
+      "dosage": "Prevention of variceal bleeding"
+    },
+    {
+      "class": "Liver Transplantation",
+      "drugs": "Orthotopic liver transplant",
+      "dosage": "Definitive treatment for end-stage disease"
+    }
+  ],
+
+  "lifestyleModifications": [
+    "Complete abstinence from alcohol",
+    "Low-sodium diet for ascites",
+    "Adequate protein intake unless encephalopathy present",
+    "Vaccination against hepatitis A and B",
+    "Avoidance of hepatotoxic drugs",
+    "Regular follow-up and cancer surveillance",
+    "Nutritional support"
+  ],
+
+  "searchKeywords": [
+    "liver cirrhosis",
+    "chronic liver disease",
+    "portal hypertension",
+    "ascites",
+    "hepatic encephalopathy",
+    "end stage liver disease"
+  ]
+},"epilepsy": {
+  "name": "Epilepsy",
+  "definition": "A chronic neurological disorder characterized by a persistent predisposition to generate unprovoked seizures due to abnormal, excessive, or synchronous neuronal activity in the brain.",
+  "overview": "Epilepsy is defined by the occurrence of two or more unprovoked seizures separated by at least 24 hours, or a single unprovoked seizure with a high risk of recurrence. Management focuses on accurate seizure classification and long-term antiepileptic drug (AED) therapy to achieve seizure control while minimizing adverse effects and drug interactions.",
+  
+  "diagnosis": {
+    "summary": "Diagnosis is primarily clinical and supported by electroencephalographic and neuroimaging findings.",
+    "goldStandard": "Electroencephalogram (EEG) demonstrating epileptiform activity.",
+    "labs": [
+      "Serum electrolytes (Na⁺, Ca²⁺, Mg²⁺)",
+      "Blood glucose",
+      "Liver function tests (baseline before AEDs)",
+      "Renal function tests",
+      "Antiepileptic drug serum levels (monitoring)"
+    ],
+    "imaging": [
+      "MRI brain (preferred)",
+      "CT brain (acute settings)"
+    ],
+    "diagnosticCriteria": [
+      "Two or more unprovoked seizures",
+      "One unprovoked seizure with high recurrence risk",
+      "EEG or imaging evidence of epileptogenic focus"
+    ]
+  },
+
+  "etiology": {
+    "summary": "Epilepsy results from genetic, structural, metabolic, immune, infectious, or unknown causes.",
+    "primary": "Genetic epilepsy",
+    "secondary": "Head injury, brain tumors, stroke, CNS infections, congenital brain malformations, metabolic disorders"
+  },
+
+  "types": [
+    {
+      "name": "Focal (Partial) Seizures",
+      "description": "Seizures originating in one hemisphere of the brain.",
+      "details": "May occur with preserved awareness (focal aware) or impaired awareness (focal impaired awareness); may progress to bilateral tonic–clonic seizures."
+    },
+    {
+      "name": "Generalized Tonic–Clonic Seizures",
+      "description": "Seizures involving both cerebral hemispheres.",
+      "details": "Characterized by loss of consciousness, tonic stiffening, followed by clonic jerking; high injury risk."
+    },
+    {
+      "name": "Absence Seizures",
+      "description": "Brief episodes of impaired consciousness.",
+      "details": "Common in children; associated with 3-Hz spike-and-wave pattern on EEG."
+    },
+    {
+      "name": "Myoclonic Seizures",
+      "description": "Sudden brief muscle jerks.",
+      "details": "Often occur shortly after waking; may be exacerbated by sleep deprivation."
+    },
+    {
+      "name": "Atonic Seizures",
+      "description": "Sudden loss of muscle tone.",
+      "details": "Leads to sudden falls; commonly seen in severe childhood epilepsies."
+    },
+    {
+      "name": "Status Epilepticus",
+      "description": "Continuous seizure activity or recurrent seizures without recovery.",
+      "details": "Medical emergency; requires immediate benzodiazepine administration followed by AED loading."
+    },
+    {
+      "name": "Drug-Resistant Epilepsy",
+      "description": "Failure of adequate trials of two appropriate AEDs.",
+      "details": "May require combination therapy, ketogenic diet, or surgical evaluation."
+    },
+    {
+      "name": "Provoked Seizures",
+      "description": "Seizures due to reversible causes.",
+      "details": "Caused by hypoglycemia, electrolyte imbalance, alcohol withdrawal; not classified as epilepsy."
+    }
+  ],
+
+  "signsAndSymptoms": [
+    "Sudden loss of consciousness",
+    "Convulsions or jerking movements",
+    "Staring spells",
+    "Aura (visual, sensory, or psychic)",
+    "Post-ictal confusion",
+    "Tongue biting",
+    "Urinary incontinence"
+  ],
+
+  "pathophysiologySteps": [
+    "Imbalance between excitatory (glutamate) and inhibitory (GABA) neurotransmission",
+    "Neuronal hyperexcitability",
+    "Hypersynchronous neuronal firing",
+    "Propagation of abnormal electrical discharges",
+    "Clinical seizure manifestation"
+  ],
+
+  "riskFactors": [
+    "History of brain injury",
+    "CNS infections",
+    "Stroke",
+    "Family history of epilepsy",
+    "Congenital brain abnormalities",
+    "Alcohol or substance withdrawal"
+  ],
+
+  "complications": [
+    "Status epilepticus",
+    "Sudden unexpected death in epilepsy (SUDEP)",
+    "Trauma and injuries",
+    "Cognitive impairment",
+    "Psychiatric disorders",
+    "Medication adverse effects"
+  ],
+
+  "standardTreatment": [
+    {
+      "class": "First-Line Antiepileptic Drugs",
+      "drugs": "Levetiracetam, Valproate, Lamotrigine",
+      "dosage": "Selected based on seizure type and patient factors"
+    },
+    {
+      "class": "Benzodiazepines (Acute Control)",
+      "drugs": "Lorazepam, Diazepam",
+      "dosage": "Used for acute seizures and status epilepticus"
+    },
+    {
+      "class": "Second-Line / Adjunctive AEDs",
+      "drugs": "Phenytoin, Carbamazepine, Topiramate",
+      "dosage": "Used in refractory cases or combination therapy"
+    },
+    {
+      "class": "Non-Pharmacologic Therapy",
+      "drugs": "Ketogenic diet, Vagus nerve stimulation, Surgery",
+      "dosage": "Considered in drug-resistant epilepsy"
+    }
+  ],
+
+  "lifestyleModifications": [
+    "Strict adherence to antiepileptic medication",
+    "Adequate sleep and stress management",
+    "Avoid alcohol and recreational drugs",
+    "Avoid seizure-triggering stimuli",
+    "Driving restrictions as per regulations",
+    "Medication compliance counseling"
+  ],
+
+  "searchKeywords": [
+    "epilepsy",
+    "seizure disorder",
+    "status epilepticus",
+    "generalized seizures",
+    "focal seizures",
+    "antiepileptic drugs"
+  ]
+},"iron_deficiency_anemia": {
+  "name": "Iron Deficiency Anemia (IDA)",
+  "definition": "A hematologic disorder characterized by reduced hemoglobin synthesis due to inadequate iron availability, resulting in microcytic, hypochromic anemia.",
+  "overview": "Iron Deficiency Anemia is the most common form of anemia worldwide. It develops when iron losses or requirements exceed intake and absorption, leading to depleted iron stores and impaired erythropoiesis. Management requires identification of the underlying cause, iron replacement therapy, and monitoring of hematologic response.",
+  
+  "diagnosis": {
+    "summary": "Diagnosis is based on hematologic indices and iron studies demonstrating depleted iron stores.",
+    "goldStandard": "Low serum ferritin indicating depleted iron stores.",
+    "labs": [
+      "Hemoglobin and hematocrit",
+      "Mean corpuscular volume (MCV)",
+      "Serum ferritin",
+      "Serum iron",
+      "Total iron-binding capacity (TIBC)",
+      "Transferrin saturation",
+      "Peripheral blood smear"
+    ],
+    "imaging": [
+      "Endoscopy or colonoscopy (suspected gastrointestinal blood loss)",
+      "Pelvic ultrasound (menorrhagia evaluation)"
+    ],
+    "diagnosticCriteria": [
+      "Low hemoglobin",
+      "Low MCV (microcytosis)",
+      "Low serum ferritin",
+      "Low serum iron with elevated TIBC",
+      "Reduced transferrin saturation"
+    ]
+  },
+
+  "etiology": {
+    "summary": "IDA results from chronic iron loss, inadequate intake, malabsorption, or increased physiological requirements.",
+    "primary": "Chronic blood loss (gastrointestinal or menstrual)",
+    "secondary": "Poor dietary intake, malabsorption syndromes, increased requirements (pregnancy, growth), chronic parasitic infection"
+  },
+
+  "types": [
+    {
+      "name": "Nutritional Iron Deficiency Anemia",
+      "description": "IDA due to inadequate dietary iron intake.",
+      "details": "Common in infants, children, vegetarians, and populations with poor nutritional access."
+    },
+    {
+      "name": "Blood Loss–Related Iron Deficiency Anemia",
+      "description": "IDA caused by chronic blood loss.",
+      "details": "Most commonly due to gastrointestinal bleeding, menorrhagia, or hookworm infestation."
+    },
+    {
+      "name": "Iron Deficiency Anemia of Pregnancy",
+      "description": "IDA associated with increased iron requirements during pregnancy.",
+      "details": "Results from expanded maternal blood volume and fetal iron demand."
+    },
+    {
+      "name": "Malabsorption-Related Iron Deficiency Anemia",
+      "description": "IDA due to impaired intestinal iron absorption.",
+      "details": "Seen in celiac disease, post-gastrectomy states, and inflammatory bowel disease."
+    },
+    {
+      "name": "Functional Iron Deficiency",
+      "description": "Iron unavailable for erythropoiesis despite normal or increased stores.",
+      "details": "Occurs in chronic inflammation and chronic kidney disease due to hepcidin-mediated iron sequestration."
+    },
+    {
+      "name": "Severe Iron Deficiency Anemia",
+      "description": "Advanced stage of iron depletion with marked anemia.",
+      "details": "Associated with significant symptoms, cardiac strain, and impaired physical and cognitive function."
+    }
+  ],
+
+  "signsAndSymptoms": [
+    "Fatigue and weakness",
+    "Pallor",
+    "Shortness of breath on exertion",
+    "Dizziness",
+    "Palpitations",
+    "Headache",
+    "Cold intolerance",
+    "Pica (craving for non-food substances)",
+    "Glossitis and angular cheilitis"
+  ],
+
+  "pathophysiologySteps": [
+    "Negative iron balance due to loss or inadequate intake",
+    "Depletion of iron stores (low ferritin)",
+    "Reduced iron availability for hemoglobin synthesis",
+    "Impaired erythropoiesis",
+    "Development of microcytic hypochromic anemia"
+  ],
+
+  "riskFactors": [
+    "Chronic gastrointestinal bleeding",
+    "Menorrhagia",
+    "Pregnancy and lactation",
+    "Poor dietary iron intake",
+    "Malabsorption syndromes",
+    "Parasitic infections",
+    "Chronic kidney disease"
+  ],
+
+  "complications": [
+    "Reduced physical and cognitive performance",
+    "Heart failure in severe anemia",
+    "Increased maternal and fetal morbidity",
+    "Impaired immunity",
+    "Delayed growth and development in children",
+    "Poor quality of life"
+  ],
+
+  "standardTreatment": [
+    {
+      "class": "Oral Iron Therapy",
+      "drugs": "Ferrous sulfate, Ferrous fumarate, Ferrous gluconate",
+      "dosage": "100–200 mg elemental iron daily in divided doses"
+    },
+    {
+      "class": "Parenteral Iron Therapy",
+      "drugs": "Iron sucrose, Ferric carboxymaltose",
+      "dosage": "Used when oral iron is ineffective or not tolerated"
+    },
+    {
+      "class": "Treatment of Underlying Cause",
+      "drugs": "Anthelmintics, GI bleed management",
+      "dosage": "Based on etiology"
+    },
+    {
+      "class": "Blood Transfusion",
+      "drugs": "Packed red blood cells",
+      "dosage": "Reserved for severe or symptomatic anemia"
+    }
+  ],
+
+  "lifestyleModifications": [
+    "Diet rich in iron-containing foods",
+    "Consumption of vitamin C to enhance iron absorption",
+    "Avoid tea and coffee with meals",
+    "Adherence to iron therapy",
+    "Regular monitoring of hemoglobin and ferritin",
+    "Treatment compliance counseling"
+  ],
+
+  "searchKeywords": [
+    "iron deficiency anemia",
+    "ida",
+    "microcytic anemia",
+    "hypochromic anemia",
+    "low ferritin",
+    "iron supplementation"
+  ]
+},"osteoarthritis": {
+  "name": "Osteoarthritis (OA)",
+  "definition": "A chronic, progressive degenerative joint disease characterized by cartilage degradation, subchondral bone remodeling, and synovial inflammation, leading to joint pain and functional limitation.",
+  "overview": "Osteoarthritis is the most common form of arthritis and primarily affects weight-bearing joints such as the knees, hips, spine, and hands. Unlike inflammatory arthritis, OA is driven by mechanical stress and biochemical changes within the joint. Management focuses on symptom relief, functional improvement, and slowing disease progression through non-pharmacologic and pharmacologic strategies.",
+  
+  "diagnosis": {
+    "summary": "Diagnosis is primarily clinical, supported by radiographic findings.",
+    "goldStandard": "Plain radiograph of affected joint showing characteristic degenerative changes.",
+    "labs": [
+      "Usually normal inflammatory markers (ESR, CRP)",
+      "Synovial fluid analysis (to rule out inflammatory arthritis)"
+    ],
+    "imaging": [
+      "X-ray of affected joint",
+      "MRI (early disease or unclear diagnosis)",
+      "Ultrasound (synovial effusion assessment)"
+    ],
+    "diagnosticCriteria": [
+      "Chronic joint pain worsened by activity",
+      "Morning stiffness lasting < 30 minutes",
+      "Radiographic evidence of joint degeneration",
+      "Absence of systemic inflammatory features"
+    ]
+  },
+
+  "etiology": {
+    "summary": "Osteoarthritis results from mechanical and biochemical factors causing progressive joint degeneration.",
+    "primary": "Age-related cartilage degeneration",
+    "secondary": "Joint trauma, obesity, congenital joint abnormalities, metabolic disorders, occupational overuse"
+  },
+
+  "types": [
+    {
+      "name": "Primary Osteoarthritis",
+      "description": "Idiopathic OA with no identifiable underlying cause.",
+      "details": "Commonly associated with aging and genetic predisposition; frequently affects knees, hips, and hands."
+    },
+    {
+      "name": "Secondary Osteoarthritis",
+      "description": "OA resulting from an underlying joint abnormality.",
+      "details": "Caused by trauma, obesity, joint deformity, metabolic disease, or inflammatory arthritis."
+    },
+    {
+      "name": "Knee Osteoarthritis",
+      "description": "Degenerative disease affecting the knee joint.",
+      "details": "Most common site; presents with pain on walking, climbing stairs, and crepitus."
+    },
+    {
+      "name": "Hip Osteoarthritis",
+      "description": "OA involving the hip joint.",
+      "details": "Pain radiates to groin or thigh; causes reduced mobility and limping."
+    },
+    {
+      "name": "Hand Osteoarthritis",
+      "description": "OA affecting small joints of the hand.",
+      "details": "Characterized by Heberden’s nodes (DIP) and Bouchard’s nodes (PIP)."
+    },
+    {
+      "name": "Spinal Osteoarthritis",
+      "description": "Degenerative changes of the spine.",
+      "details": "Leads to chronic back pain, stiffness, and possible nerve compression."
+    },
+    {
+      "name": "Erosive Osteoarthritis",
+      "description": "Inflammatory subset of hand OA.",
+      "details": "Characterized by episodic inflammation and erosive changes on imaging."
+    },
+    {
+      "name": "Advanced (End-Stage) Osteoarthritis",
+      "description": "Severe joint degeneration with significant disability.",
+      "details": "Often requires surgical intervention such as joint replacement."
+    }
+  ],
+
+  "signsAndSymptoms": [
+    "Joint pain worsened by activity",
+    "Morning stiffness lasting less than 30 minutes",
+    "Joint swelling",
+    "Crepitus",
+    "Reduced range of motion",
+    "Joint deformity in advanced stages",
+    "Functional limitation"
+  ],
+
+  "pathophysiologySteps": [
+    "Mechanical stress on joint cartilage",
+    "Chondrocyte dysfunction and cartilage degradation",
+    "Subchondral bone remodeling and osteophyte formation",
+    "Synovial inflammation",
+    "Progressive joint space narrowing and pain"
+  ],
+
+  "riskFactors": [
+    "Advanced age",
+    "Obesity",
+    "Female gender",
+    "Previous joint injury",
+    "Occupational joint overuse",
+    "Genetic predisposition",
+    "Muscle weakness"
+  ],
+
+  "complications": [
+    "Chronic pain",
+    "Reduced mobility",
+    "Functional disability",
+    "Depression",
+    "Increased fall risk",
+    "Dependence on caregivers"
+  ],
+
+  "standardTreatment": [
+    {
+      "class": "Non-Pharmacologic Therapy",
+      "drugs": "Exercise therapy, Weight reduction, Physical therapy",
+      "dosage": "First-line management for all patients"
+    },
+    {
+      "class": "Analgesics",
+      "drugs": "Acetaminophen",
+      "dosage": "First-line pharmacologic option for mild pain"
+    },
+    {
+      "class": "Nonsteroidal Anti-Inflammatory Drugs (NSAIDs)",
+      "drugs": "Ibuprofen, Naproxen, Diclofenac",
+      "dosage": "Used for moderate to severe pain; lowest effective dose"
+    },
+    {
+      "class": "Intra-Articular Therapy",
+      "drugs": "Corticosteroids, Hyaluronic acid",
+      "dosage": "Used for refractory joint pain"
+    },
+    {
+      "class": "Surgical Management",
+      "drugs": "Joint replacement surgery",
+      "dosage": "Indicated in severe, disabling OA"
+    }
+  ],
+
+  "lifestyleModifications": [
+    "Weight reduction",
+    "Regular low-impact exercise",
+    "Joint protection techniques",
+    "Use of assistive devices",
+    "Avoidance of joint overuse",
+    "Patient education and self-management"
+  ],
+
+  "searchKeywords": [
+    "osteoarthritis",
+    "oa",
+    "degenerative joint disease",
+    "knee osteoarthritis",
+    "hip osteoarthritis",
+    "joint pain"
+  ]
+},"tuberculosis": {
+  "name": "Tuberculosis (TB)",
+  "definition": "A chronic infectious disease caused by Mycobacterium tuberculosis, primarily affecting the lungs but capable of involving multiple organ systems.",
+  "overview": "Tuberculosis is a major global health problem transmitted via airborne droplets. Infection may remain latent or progress to active disease depending on host immunity. Pharmacotherapy requires prolonged multidrug regimens to achieve cure, prevent resistance, and reduce transmission, making adherence and monitoring critical components of care.",
+  
+  "diagnosis": {
+    "summary": "Diagnosis is based on microbiological confirmation supported by radiological and immunological testing.",
+    "goldStandard": "Sputum culture positive for Mycobacterium tuberculosis.",
+    "labs": [
+      "Sputum smear microscopy (AFB)",
+      "Sputum culture for Mycobacterium tuberculosis",
+      "Nucleic acid amplification test (CBNAAT / GeneXpert)",
+      "Tuberculin skin test (Mantoux)",
+      "Interferon-gamma release assay (IGRA)",
+      "Baseline liver function tests"
+    ],
+    "imaging": [
+      "Chest X-ray",
+      "CT chest (extrapulmonary or complex cases)"
+    ],
+    "diagnosticCriteria": [
+      "Microbiological confirmation of M. tuberculosis",
+      "Radiographic findings consistent with TB",
+      "Clinical symptoms with epidemiological risk factors"
+    ]
+  },
+
+  "etiology": {
+    "summary": "TB is caused by inhalation of airborne droplets containing Mycobacterium tuberculosis.",
+    "primary": "Mycobacterium tuberculosis infection",
+    "secondary": "Immunosuppression (HIV), malnutrition, diabetes mellitus, chronic kidney disease, smoking"
+  },
+
+  "types": [
+    {
+      "name": "Pulmonary Tuberculosis",
+      "description": "TB involving lung parenchyma.",
+      "details": "Most common form; major source of disease transmission."
+    },
+    {
+      "name": "Extrapulmonary Tuberculosis",
+      "description": "TB affecting organs other than lungs.",
+      "details": "Includes lymph nodes, pleura, bones, joints, genitourinary system, and CNS."
+    },
+    {
+      "name": "Latent Tuberculosis Infection (LTBI)",
+      "description": "Asymptomatic infection without active disease.",
+      "details": "Positive immunological tests with no clinical or radiological evidence of active TB."
+    },
+    {
+      "name": "Active Tuberculosis",
+      "description": "Clinically and microbiologically active disease.",
+      "details": "Requires immediate multidrug therapy to prevent spread."
+    },
+    {
+      "name": "Miliary Tuberculosis",
+      "description": "Disseminated hematogenous spread of TB.",
+      "details": "Severe form affecting multiple organs; common in immunocompromised patients."
+    },
+    {
+      "name": "Drug-Resistant Tuberculosis",
+      "description": "TB resistant to one or more first-line drugs.",
+      "details": "Includes MDR-TB (isoniazid + rifampicin resistance) and XDR-TB."
+    },
+    {
+      "name": "HIV-Associated Tuberculosis",
+      "description": "TB occurring in patients with HIV infection.",
+      "details": "Often presents with atypical features and extrapulmonary involvement."
+    },
+    {
+      "name": "Pediatric Tuberculosis",
+      "description": "TB occurring in children.",
+      "details": "Often paucibacillary with higher risk of dissemination."
+    }
+  ],
+
+  "signsAndSymptoms": [
+    "Chronic cough lasting more than 2 weeks",
+    "Hemoptysis",
+    "Fever",
+    "Night sweats",
+    "Weight loss",
+    "Loss of appetite",
+    "Fatigue",
+    "Chest pain"
+  ],
+
+  "pathophysiologySteps": [
+    "Inhalation of Mycobacterium tuberculosis",
+    "Alveolar macrophage ingestion of bacilli",
+    "Granuloma formation to contain infection",
+    "Latent infection or progression to active disease",
+    "Tissue necrosis and cavitation in active TB"
+  ],
+
+  "riskFactors": [
+    "Close contact with TB patient",
+    "HIV infection",
+    "Malnutrition",
+    "Diabetes mellitus",
+    "Smoking",
+    "Alcohol abuse",
+    "Immunosuppressive therapy"
+  ],
+
+  "complications": [
+    "Hemoptysis",
+    "Respiratory failure",
+    "Pleural effusion",
+    "Tuberculous meningitis",
+    "Spinal TB (Pott’s disease)",
+    "Drug-induced hepatotoxicity",
+    "Relapse or treatment failure"
+  ],
+
+  "standardTreatment": [
+    {
+      "class": "First-Line Anti-Tubercular Therapy",
+      "drugs": "Isoniazid, Rifampicin, Pyrazinamide, Ethambutol",
+      "dosage": "Intensive phase: 2 months (HRZE) followed by continuation phase: 4 months (HR)"
+    },
+    {
+      "class": "Latent TB Therapy",
+      "drugs": "Isoniazid or Rifapentine-based regimens",
+      "dosage": "3–9 months depending on regimen"
+    },
+    {
+      "class": "Drug-Resistant TB Therapy",
+      "drugs": "Fluoroquinolones, Bedaquiline, Linezolid",
+      "dosage": "Individualized prolonged regimens"
+    },
+    {
+      "class": "Adjunctive Therapy",
+      "drugs": "Pyridoxine (Vitamin B6)",
+      "dosage": "Prevention of isoniazid-induced neuropathy"
+    }
+  ],
+
+  "lifestyleModifications": [
+    "Strict adherence to anti-tubercular therapy",
+    "Adequate nutrition and protein intake",
+    "Smoking cessation",
+    "Avoid alcohol during therapy",
+    "Respiratory hygiene to prevent transmission",
+    "Regular follow-up and sputum monitoring"
+  ],
+
+  "searchKeywords": [
+    "tuberculosis",
+    "tb",
+    "pulmonary tuberculosis",
+    "latent tb",
+    "mdr tb",
+    "antitubercular therapy"
+  ]
+},"parkinsons_disease": {
+  "name": "Parkinson’s Disease (PD)",
+  "definition": "A chronic, progressive neurodegenerative disorder characterized by degeneration of dopaminergic neurons in the substantia nigra, resulting in motor and non-motor dysfunction.",
+  "overview": "Parkinson’s Disease is marked by dopamine deficiency in the basal ganglia, leading to characteristic motor symptoms such as bradykinesia, rigidity, and resting tremor, along with significant non-motor manifestations. Management is primarily pharmacologic, aimed at restoring dopaminergic activity, improving quality of life, and minimizing long-term treatment complications.",
+  
+  "diagnosis": {
+    "summary": "Diagnosis is clinical, based on cardinal motor features and response to dopaminergic therapy.",
+    "goldStandard": "Clinical diagnosis supported by improvement with levodopa therapy.",
+    "labs": [
+      "No specific diagnostic laboratory test",
+      "Baseline liver and renal function tests (before therapy)"
+    ],
+    "imaging": [
+      "MRI brain (to exclude secondary causes)",
+      "Dopamine transporter imaging (DaTscan) in uncertain cases"
+    ],
+    "diagnosticCriteria": [
+      "Bradykinesia plus resting tremor or rigidity",
+      "Progressive course",
+      "Clear response to dopaminergic therapy",
+      "Exclusion of secondary parkinsonism"
+    ]
+  },
+
+  "etiology": {
+    "summary": "Parkinson’s Disease results from progressive loss of dopaminergic neurons with accumulation of Lewy bodies.",
+    "primary": "Idiopathic neurodegeneration",
+    "secondary": "Genetic mutations, toxin exposure, drug-induced dopamine blockade"
+  },
+
+  "types": [
+    {
+      "name": "Idiopathic Parkinson’s Disease",
+      "description": "Classic form of Parkinson’s Disease.",
+      "details": "Most common type; characterized by gradual onset and progressive motor symptoms."
+    },
+    {
+      "name": "Young-Onset Parkinson’s Disease",
+      "description": "PD occurring before 50 years of age.",
+      "details": "Often associated with genetic mutations; higher risk of levodopa-induced dyskinesias."
+    },
+    {
+      "name": "Parkinson’s Disease with Dementia",
+      "description": "PD associated with cognitive decline.",
+      "details": "Occurs in advanced disease; characterized by memory loss and executive dysfunction."
+    },
+    {
+      "name": "Drug-Induced Parkinsonism",
+      "description": "Parkinsonian symptoms caused by dopamine antagonist drugs.",
+      "details": "Common culprits include antipsychotics and metoclopramide; symptoms may be reversible."
+    },
+    {
+      "name": "Atypical Parkinsonian Syndromes",
+      "description": "Parkinson-like disorders with poor levodopa response.",
+      "details": "Includes multiple system atrophy, progressive supranuclear palsy, and corticobasal degeneration."
+    },
+    {
+      "name": "Advanced Parkinson’s Disease",
+      "description": "Late-stage PD with motor fluctuations.",
+      "details": "Characterized by wearing-off phenomena and dyskinesias."
+    }
+  ],
+
+  "signsAndSymptoms": [
+    "Bradykinesia",
+    "Resting tremor",
+    "Muscle rigidity",
+    "Postural instability",
+    "Shuffling gait",
+    "Masked facies",
+    "Micrographia",
+    "Depression and anxiety",
+    "Sleep disturbances"
+  ],
+
+  "pathophysiologySteps": [
+    "Degeneration of dopaminergic neurons in substantia nigra",
+    "Reduced dopamine levels in striatum",
+    "Imbalance between dopaminergic and cholinergic activity",
+    "Impaired basal ganglia motor control",
+    "Progressive motor and non-motor symptoms"
+  ],
+
+  "riskFactors": [
+    "Advanced age",
+    "Male gender",
+    "Family history of Parkinson’s Disease",
+    "Environmental toxin exposure",
+    "Head trauma"
+  ],
+
+  "complications": [
+    "Motor fluctuations",
+    "Levodopa-induced dyskinesias",
+    "Falls and fractures",
+    "Cognitive impairment and dementia",
+    "Psychosis",
+    "Autonomic dysfunction"
+  ],
+
+  "standardTreatment": [
+    {
+      "class": "Dopamine Precursor",
+      "drugs": "Levodopa + Carbidopa",
+      "dosage": "Most effective therapy; dose individualized based on symptom severity"
+    },
+    {
+      "class": "Dopamine Agonists",
+      "drugs": "Pramipexole, Ropinirole",
+      "dosage": "Used in early disease or as adjunct to levodopa"
+    },
+    {
+      "class": "MAO-B Inhibitors",
+      "drugs": "Selegiline, Rasagiline",
+      "dosage": "Used in early disease or as add-on therapy"
+    },
+    {
+      "class": "COMT Inhibitors",
+      "drugs": "Entacapone",
+      "dosage": "Used to reduce levodopa wearing-off"
+    },
+    {
+      "class": "Anticholinergics",
+      "drugs": "Trihexyphenidyl",
+      "dosage": "Used primarily for tremor in younger patients"
+    },
+    {
+      "class": "Advanced Therapy",
+      "drugs": "Deep brain stimulation",
+      "dosage": "Considered in refractory advanced disease"
+    }
+  ],
+
+  "lifestyleModifications": [
+    "Regular physical exercise",
+    "Physiotherapy and balance training",
+    "Speech and swallowing therapy",
+    "Adequate nutrition and hydration",
+    "Medication adherence counseling",
+    "Fall prevention strategies"
+  ],
+
+  "searchKeywords": [
+    "parkinson’s disease",
+    "pd",
+    "dopamine deficiency",
+    "levodopa",
+    "parkinsonism",
+    "movement disorder"
+  ]
+},"chronic_pancreatitis": {
+  "name": "Chronic Pancreatitis",
+  "definition": "A progressive inflammatory disease of the pancreas characterized by irreversible structural damage, fibrosis, and gradual loss of exocrine and endocrine function.",
+  "overview": "Chronic Pancreatitis results from persistent pancreatic inflammation leading to permanent damage of pancreatic tissue. The disease is commonly associated with chronic alcohol consumption and results in chronic abdominal pain, malabsorption due to exocrine insufficiency, and diabetes mellitus due to endocrine failure. Pharmacotherapy focuses on pain control, pancreatic enzyme replacement, nutritional support, and management of complications.",
+  
+  "diagnosis": {
+    "summary": "Diagnosis is based on clinical features supported by imaging evidence of pancreatic structural damage.",
+    "goldStandard": "Contrast-enhanced CT scan showing pancreatic calcifications and ductal changes.",
+    "labs": [
+      "Serum amylase and lipase (often normal in chronic disease)",
+      "Fecal elastase (exocrine pancreatic insufficiency)",
+      "Fasting blood glucose / HbA1c",
+      "Fat-soluble vitamin levels (A, D, E, K)"
+    ],
+    "imaging": [
+      "CT abdomen",
+      "MRI / MRCP",
+      "Endoscopic ultrasound (EUS)"
+    ],
+    "diagnosticCriteria": [
+      "Chronic abdominal pain with pancreatic imaging abnormalities",
+      "Evidence of pancreatic calcifications or ductal irregularities",
+      "Exocrine or endocrine pancreatic insufficiency"
+    ]
+  },
+
+  "etiology": {
+    "summary": "Chronic Pancreatitis develops due to repeated or sustained pancreatic injury.",
+    "primary": "Chronic alcohol consumption",
+    "secondary": "Smoking, genetic mutations, autoimmune pancreatitis, obstructive pancreatic duct disease, hypercalcemia, hypertriglyceridemia"
+  },
+
+  "types": [
+    {
+      "name": "Alcohol-Induced Chronic Pancreatitis",
+      "description": "Pancreatitis caused by long-term alcohol use.",
+      "details": "Most common form; alcohol causes direct pancreatic toxicity and ductal obstruction."
+    },
+    {
+      "name": "Idiopathic Chronic Pancreatitis",
+      "description": "Chronic pancreatitis with no identifiable cause.",
+      "details": "Often presents in younger individuals; may have genetic predisposition."
+    },
+    {
+      "name": "Hereditary Chronic Pancreatitis",
+      "description": "Genetically mediated pancreatic inflammation.",
+      "details": "Associated with PRSS1 and SPINK1 gene mutations; early onset and progressive course."
+    },
+    {
+      "name": "Autoimmune Pancreatitis",
+      "description": "Immune-mediated pancreatic inflammation.",
+      "details": "Associated with IgG4-related disease; responds well to corticosteroids."
+    },
+    {
+      "name": "Obstructive Chronic Pancreatitis",
+      "description": "Pancreatitis due to pancreatic duct obstruction.",
+      "details": "Caused by tumors, strictures, or gallstones obstructing pancreatic drainage."
+    },
+    {
+      "name": "Tropical Chronic Pancreatitis",
+      "description": "Chronic pancreatitis seen in tropical regions.",
+      "details": "Associated with malnutrition and early onset diabetes."
+    },
+    {
+      "name": "Chronic Pancreatitis with Exocrine Insufficiency",
+      "description": "Pancreatitis with impaired digestive enzyme secretion.",
+      "details": "Leads to steatorrhea, weight loss, and fat-soluble vitamin deficiency."
+    },
+    {
+      "name": "Chronic Pancreatitis with Endocrine Insufficiency",
+      "description": "Pancreatitis with diabetes mellitus.",
+      "details": "Also known as pancreatogenic (Type 3c) diabetes."
+    }
+  ],
+
+  "signsAndSymptoms": [
+    "Chronic epigastric pain radiating to the back",
+    "Pain worsened by meals",
+    "Steatorrhea",
+    "Weight loss",
+    "Diarrhea",
+    "Fatigue",
+    "Polyuria and polydipsia (diabetes)"
+  ],
+
+  "pathophysiologySteps": [
+    "Repeated pancreatic injury",
+    "Chronic inflammation and fibrosis",
+    "Loss of acinar cell function",
+    "Reduced pancreatic enzyme secretion",
+    "Malabsorption and nutritional deficiencies",
+    "Progressive endocrine dysfunction"
+  ],
+
+  "riskFactors": [
+    "Chronic alcohol consumption",
+    "Smoking",
+    "Genetic predisposition",
+    "Hypertriglyceridemia",
+    "Hypercalcemia",
+    "History of recurrent acute pancreatitis"
+  ],
+
+  "complications": [
+    "Chronic abdominal pain",
+    "Exocrine pancreatic insufficiency",
+    "Pancreatogenic diabetes mellitus",
+    "Pancreatic pseudocysts",
+    "Bile duct obstruction",
+    "Malnutrition",
+    "Pancreatic cancer"
+  ],
+
+  "standardTreatment": [
+    {
+      "class": "Pancreatic Enzyme Replacement Therapy",
+      "drugs": "Pancrelipase",
+      "dosage": "Dose adjusted based on fat content of meals"
+    },
+    {
+      "class": "Analgesics",
+      "drugs": "Acetaminophen, NSAIDs, Opioids",
+      "dosage": "Stepwise pain management approach"
+    },
+    {
+      "class": "Acid Suppression Therapy",
+      "drugs": "Proton pump inhibitors",
+      "dosage": "Enhances enzyme efficacy and reduces gastric acid"
+    },
+    {
+      "class": "Glycemic Control",
+      "drugs": "Insulin",
+      "dosage": "Used in pancreatogenic diabetes"
+    },
+    {
+      "class": "Endoscopic / Surgical Management",
+      "drugs": "Endoscopic drainage, Pancreatic surgery",
+      "dosage": "Used for refractory pain or complications"
+    }
+  ],
+
+  "lifestyleModifications": [
+    "Complete abstinence from alcohol",
+    "Smoking cessation",
+    "Small, frequent low-fat meals",
+    "Adequate calorie and protein intake",
+    "Fat-soluble vitamin supplementation",
+    "Strict adherence to enzyme therapy",
+    "Regular follow-up for complications"
+  ],
+
+  "searchKeywords": [
+    "chronic pancreatitis",
+    "pancreatic insufficiency",
+    "steatorrhea",
+    "pancrelipase",
+    "alcoholic pancreatitis",
+    "type 3c diabetes"
+  ]
+},"gout": {
+  "name": "Gout",
+  "definition": "A metabolic inflammatory arthritis caused by deposition of monosodium urate crystals in joints and tissues due to chronic hyperuricemia.",
+  "overview": "Gout is characterized by recurrent episodes of acute inflammatory arthritis resulting from elevated serum uric acid levels. Long-term disease progression can lead to chronic tophaceous gout, joint destruction, and renal complications. Pharmacotherapy focuses on acute flare management and long-term urate-lowering therapy to prevent recurrence.",
+  
+  "diagnosis": {
+    "summary": "Diagnosis is confirmed by identification of monosodium urate crystals or supportive clinical and laboratory findings.",
+    "goldStandard": "Synovial fluid analysis showing negatively birefringent monosodium urate crystals.",
+    "labs": [
+      "Serum uric acid",
+      "Complete blood count",
+      "Erythrocyte sedimentation rate (ESR)",
+      "C-reactive protein (CRP)",
+      "Renal function tests"
+    ],
+    "imaging": [
+      "Joint ultrasound",
+      "Dual-energy CT (urate crystal detection)",
+      "X-ray joints (chronic gout)"
+    ],
+    "diagnosticCriteria": [
+      "Acute monoarticular arthritis",
+      "Elevated serum uric acid",
+      "Identification of urate crystals",
+      "Imaging evidence of urate deposition"
+    ]
+  },
+
+  "etiology": {
+    "summary": "Gout results from impaired uric acid excretion or increased production leading to hyperuricemia.",
+    "primary": "Idiopathic reduced renal uric acid excretion",
+    "secondary": "Chronic kidney disease, diuretics, high purine diet, alcohol consumption, hematologic malignancies"
+  },
+
+  "types": [
+    {
+      "name": "Asymptomatic Hyperuricemia",
+      "description": "Elevated serum uric acid without clinical symptoms.",
+      "details": "May precede clinical gout; usually does not require pharmacologic treatment."
+    },
+    {
+      "name": "Acute Gouty Arthritis",
+      "description": "Sudden onset of severe joint inflammation.",
+      "details": "Commonly affects first metatarsophalangeal joint (podagra)."
+    },
+    {
+      "name": "Intercritical Gout",
+      "description": "Asymptomatic period between acute attacks.",
+      "details": "Urate crystals persist despite symptom resolution."
+    },
+    {
+      "name": "Chronic Tophaceous Gout",
+      "description": "Advanced gout with tophi formation.",
+      "details": "Leads to joint destruction and deformity."
+    },
+    {
+      "name": "Renal Gout",
+      "description": "Gout associated with renal complications.",
+      "details": "Includes uric acid nephrolithiasis and chronic urate nephropathy."
+    },
+    {
+      "name": "Drug-Induced Gout",
+      "description": "Gout precipitated by medications.",
+      "details": "Common drugs include thiazide diuretics and low-dose aspirin."
+    }
+  ],
+
+  "signsAndSymptoms": [
+    "Sudden severe joint pain",
+    "Joint swelling and redness",
+    "Warmth over affected joint",
+    "Limited range of motion",
+    "Tophi in chronic disease",
+    "Fever during acute attacks"
+  ],
+
+  "pathophysiologySteps": [
+    "Hyperuricemia due to overproduction or underexcretion",
+    "Supersaturation of uric acid",
+    "Monosodium urate crystal deposition",
+    "Activation of inflammatory cascade",
+    "Acute joint inflammation and pain"
+  ],
+
+  "riskFactors": [
+    "Male gender",
+    "Advanced age",
+    "Obesity",
+    "High purine diet",
+    "Alcohol intake",
+    "Chronic kidney disease",
+    "Diuretic therapy"
+  ],
+
+  "complications": [
+    "Recurrent gout attacks",
+    "Chronic joint damage",
+    "Tophi formation",
+    "Uric acid kidney stones",
+    "Chronic kidney disease progression"
+  ],
+
+  "standardTreatment": [
+    {
+      "class": "Acute Gout Management",
+      "drugs": "NSAIDs, Colchicine, Corticosteroids",
+      "dosage": "Initiated as early as possible during acute attack"
+    },
+    {
+      "class": "Urate-Lowering Therapy (Xanthine Oxidase Inhibitors)",
+      "drugs": "Allopurinol, Febuxostat",
+      "dosage": "Titrated to achieve serum uric acid < 6 mg/dL"
+    },
+    {
+      "class": "Uricosuric Agents",
+      "drugs": "Probenecid",
+      "dosage": "Used when renal function is adequate"
+    },
+    {
+      "class": "Anti-Inflammatory Prophylaxis",
+      "drugs": "Low-dose colchicine or NSAIDs",
+      "dosage": "Used during initiation of urate-lowering therapy"
+    }
+  ],
+
+  "lifestyleModifications": [
+    "Limit purine-rich foods",
+    "Avoid alcohol, especially beer",
+    "Maintain healthy body weight",
+    "Adequate hydration",
+    "Avoid medications that increase uric acid when possible",
+    "Adherence to long-term urate-lowering therapy"
+  ],
+
+  "searchKeywords": [
+    "gout",
+    "hyperuricemia",
+    "acute gouty arthritis",
+    "tophi",
+    "allopurinol",
+    "colchicine"
+  ]
+},"benign_prostatic_hyperplasia": {
+  "name": "Benign Prostatic Hyperplasia (BPH)",
+  "definition": "A nonmalignant enlargement of the prostate gland resulting from hyperplasia of prostatic stromal and epithelial cells, leading to lower urinary tract symptoms due to bladder outlet obstruction.",
+  "overview": "Benign Prostatic Hyperplasia is a common age-related condition in men characterized by progressive prostate enlargement. The resulting bladder outlet obstruction causes lower urinary tract symptoms (LUTS), which may be obstructive, irritative, or both. Management is guided by symptom severity, prostate size, and patient preference, with pharmacotherapy forming the cornerstone of treatment.",
+  
+  "diagnosis": {
+    "summary": "Diagnosis is based on clinical evaluation, symptom scoring, and exclusion of other causes of LUTS.",
+    "goldStandard": "Clinical diagnosis supported by symptom assessment and prostate evaluation.",
+    "labs": [
+      "Prostate-specific antigen (PSA)",
+      "Urinalysis",
+      "Serum creatinine (renal function assessment)"
+    ],
+    "imaging": [
+      "Ultrasound prostate",
+      "Post-void residual urine measurement",
+      "Uroflowmetry"
+    ],
+    "diagnosticCriteria": [
+      "Presence of lower urinary tract symptoms",
+      "Enlarged prostate on examination or imaging",
+      "Exclusion of prostate cancer and urinary tract infection"
+    ]
+  },
+
+  "etiology": {
+    "summary": "BPH develops due to age-related hormonal changes leading to prostate cell proliferation.",
+    "primary": "Age-related dihydrotestosterone (DHT)–mediated prostate growth",
+    "secondary": "Genetic predisposition, obesity, metabolic syndrome"
+  },
+
+  "types": [
+    {
+      "name": "Mild BPH",
+      "description": "BPH with minimal urinary symptoms.",
+      "details": "Symptoms are mild and usually managed with watchful waiting and lifestyle measures."
+    },
+    {
+      "name": "Moderate BPH",
+      "description": "BPH with bothersome urinary symptoms.",
+      "details": "Typically requires pharmacologic therapy for symptom control."
+    },
+    {
+      "name": "Severe BPH",
+      "description": "BPH with severe or refractory symptoms.",
+      "details": "Often associated with complications and may require surgical intervention."
+    },
+    {
+      "name": "Dynamic BPH",
+      "description": "Symptoms caused by increased smooth muscle tone.",
+      "details": "Responds well to alpha-1 adrenergic blockers."
+    },
+    {
+      "name": "Static BPH",
+      "description": "Symptoms caused by prostate enlargement.",
+      "details": "Best treated with 5-alpha reductase inhibitors."
+    },
+    {
+      "name": "BPH with Complications",
+      "description": "BPH associated with urinary retention or renal impairment.",
+      "details": "May require catheterization or surgical management."
+    }
+  ],
+
+  "signsAndSymptoms": [
+    "Urinary hesitancy",
+    "Weak urine stream",
+    "Intermittency",
+    "Incomplete bladder emptying",
+    "Nocturia",
+    "Urgency",
+    "Frequency",
+    "Acute urinary retention (severe cases)"
+  ],
+
+  "pathophysiologySteps": [
+    "Age-related increase in DHT within prostate",
+    "Prostate stromal and epithelial hyperplasia",
+    "Prostate enlargement and increased smooth muscle tone",
+    "Bladder outlet obstruction",
+    "Lower urinary tract symptoms and bladder dysfunction"
+  ],
+
+  "riskFactors": [
+    "Advanced age",
+    "Family history of BPH",
+    "Obesity",
+    "Sedentary lifestyle",
+    "Metabolic syndrome",
+    "Diabetes mellitus"
+  ],
+
+  "complications": [
+    "Acute urinary retention",
+    "Recurrent urinary tract infections",
+    "Bladder stones",
+    "Hematuria",
+    "Hydronephrosis",
+    "Renal insufficiency"
+  ],
+
+  "standardTreatment": [
+    {
+      "class": "Alpha-1 Adrenergic Blockers",
+      "drugs": "Tamsulosin, Alfuzosin, Doxazosin",
+      "dosage": "First-line therapy for rapid symptom relief"
+    },
+    {
+      "class": "5-Alpha Reductase Inhibitors",
+      "drugs": "Finasteride, Dutasteride",
+      "dosage": "Used in patients with enlarged prostate; reduces disease progression"
+    },
+    {
+      "class": "Combination Therapy",
+      "drugs": "Alpha blocker + 5-alpha reductase inhibitor",
+      "dosage": "Used in moderate to severe BPH with large prostate size"
+    },
+    {
+      "class": "Phosphodiesterase-5 Inhibitors",
+      "drugs": "Tadalafil",
+      "dosage": "Improves LUTS and erectile dysfunction"
+    },
+    {
+      "class": "Surgical Management",
+      "drugs": "TURP, Laser therapy",
+      "dosage": "Indicated in refractory or complicated BPH"
+    }
+  ],
+
+  "lifestyleModifications": [
+    "Reduce evening fluid intake",
+    "Limit caffeine and alcohol",
+    "Timed voiding and bladder training",
+    "Regular physical activity",
+    "Weight management",
+    "Avoid medications that worsen urinary symptoms"
+  ],
+
+  "searchKeywords": [
+    "benign prostatic hyperplasia",
+    "bph",
+    "lower urinary tract symptoms",
+    "prostate enlargement",
+    "tamsulosin",
+    "finasteride"
+  ]
+},"asthma": {
+  "name": "Asthma",
+  "definition": "A chronic inflammatory airway disorder characterized by variable and recurring respiratory symptoms, reversible airflow obstruction, and bronchial hyperresponsiveness.",
+  "overview": "Asthma is a heterogeneous disease marked by chronic airway inflammation and episodic bronchoconstriction. Symptoms vary over time and intensity and are triggered by allergens, exercise, infections, or irritants. Pharmacotherapy follows a step-wise approach focusing on inhaled anti-inflammatory therapy for control and bronchodilators for symptom relief.",
+  
+  "diagnosis": {
+    "summary": "Diagnosis is based on characteristic respiratory symptoms and demonstration of variable airflow limitation.",
+    "goldStandard": "Spirometry showing reversible airflow obstruction.",
+    "labs": [
+      "Eosinophil count",
+      "Total IgE (allergic asthma)",
+      "Fractional exhaled nitric oxide (FeNO) (where available)"
+    ],
+    "imaging": [
+      "Chest X-ray (to exclude alternative diagnoses)"
+    ],
+    "diagnosticCriteria": [
+      "History of wheeze, cough, chest tightness, or dyspnea",
+      "Reduced FEV1/FVC ratio",
+      "Significant bronchodilator reversibility (FEV1 increase ≥12% and ≥200 mL)"
+    ]
+  },
+
+  "etiology": {
+    "summary": "Asthma results from chronic airway inflammation with genetic predisposition and environmental triggers.",
+    "primary": "Atopy and allergic sensitization",
+    "secondary": "Respiratory infections, occupational exposures, air pollution, exercise, medications (NSAIDs, beta-blockers)"
+  },
+
+  "types": [
+    {
+      "name": "Allergic (Atopic) Asthma",
+      "description": "Asthma associated with IgE-mediated allergic responses.",
+      "details": "Often begins in childhood; associated with eczema, allergic rhinitis, and elevated IgE levels."
+    },
+    {
+      "name": "Non-Allergic Asthma",
+      "description": "Asthma without allergic sensitization.",
+      "details": "More common in adults; often more severe and less responsive to inhaled corticosteroids."
+    },
+    {
+      "name": "Exercise-Induced Bronchoconstriction",
+      "description": "Asthma symptoms triggered by physical exertion.",
+      "details": "Managed with pre-exercise short-acting beta-agonists or inhaled corticosteroids."
+    },
+    {
+      "name": "Occupational Asthma",
+      "description": "Asthma caused by workplace exposures.",
+      "details": "Improves with removal from the offending agent; early recognition is essential."
+    },
+    {
+      "name": "Aspirin-Exacerbated Respiratory Disease",
+      "description": "Asthma worsened by NSAIDs.",
+      "details": "Associated with nasal polyps and chronic rhinosinusitis."
+    },
+    {
+      "name": "Severe Persistent Asthma",
+      "description": "Asthma poorly controlled despite high-dose therapy.",
+      "details": "May require biologic agents or oral corticosteroids."
+    },
+    {
+      "name": "Acute Asthma Exacerbation",
+      "description": "Sudden worsening of asthma symptoms.",
+      "details": "Requires rapid-acting bronchodilators and systemic corticosteroids."
+    }
+  ],
+
+  "signsAndSymptoms": [
+    "Wheezing",
+    "Shortness of breath",
+    "Chest tightness",
+    "Cough (especially at night or early morning)",
+    "Prolonged expiration",
+    "Use of accessory muscles in severe attacks"
+  ],
+
+  "pathophysiologySteps": [
+    "Exposure to trigger",
+    "Airway inflammation and edema",
+    "Bronchial smooth muscle contraction",
+    "Mucus hypersecretion",
+    "Airflow obstruction and hyperresponsiveness"
+  ],
+
+  "riskFactors": [
+    "Family history of asthma or atopy",
+    "Allergen exposure",
+    "Smoking or secondhand smoke",
+    "Air pollution",
+    "Obesity",
+    "Respiratory infections in early life"
+  ],
+
+  "complications": [
+    "Frequent exacerbations",
+    "Status asthmaticus",
+    "Reduced lung function",
+    "Medication adverse effects",
+    "Impaired quality of life"
+  ],
+
+  "standardTreatment": [
+    {
+      "class": "Reliever Therapy",
+      "drugs": "Short-acting beta-agonists (Salbutamol)",
+      "dosage": "As needed for symptom relief"
+    },
+    {
+      "class": "Controller Therapy",
+      "drugs": "Inhaled corticosteroids (Budesonide, Fluticasone)",
+      "dosage": "First-line for long-term control"
+    },
+    {
+      "class": "Combination Therapy",
+      "drugs": "ICS + LABA (Budesonide/Formoterol)",
+      "dosage": "Used in moderate to severe persistent asthma"
+    },
+    {
+      "class": "Leukotriene Modifiers",
+      "drugs": "Montelukast",
+      "dosage": "Adjunctive therapy or alternative in mild asthma"
+    },
+    {
+      "class": "Biologic Therapy",
+      "drugs": "Omalizumab, Mepolizumab",
+      "dosage": "Used in severe eosinophilic or allergic asthma"
+    },
+    {
+      "class": "Systemic Corticosteroids",
+      "drugs": "Prednisolone",
+      "dosage": "Short courses for acute exacerbations"
+    }
+  ],
+
+  "lifestyleModifications": [
+    "Avoid known triggers",
+    "Smoking cessation",
+    "Correct inhaler technique education",
+    "Adherence to controller therapy",
+    "Vaccination against influenza",
+    "Regular follow-up and action plan use"
+  ],
+
+  "searchKeywords": [
+    "asthma",
+    "bronchial asthma",
+    "wheezing",
+    "airway inflammation",
+    "inhaled corticosteroids",
+    "bronchodilators"
+  ]
+},"hypertension": {
+  "name": "Hypertension",
+  "definition": "A chronic cardiovascular disorder characterized by persistently elevated arterial blood pressure that increases the risk of cardiovascular, cerebrovascular, and renal complications.",
+  "overview": "Hypertension is a major modifiable risk factor for cardiovascular disease and mortality. It is often asymptomatic and diagnosed through repeated blood pressure measurements. Pharmacotherapy follows evidence-based algorithms emphasizing cardiovascular risk reduction, target-organ protection, and individualized drug selection based on comorbid conditions.",
+  
+  "diagnosis": {
+    "summary": "Diagnosis is based on repeated elevated blood pressure measurements obtained under standardized conditions.",
+    "goldStandard": "Average of two or more properly measured blood pressure readings on two or more occasions.",
+    "labs": [
+      "Serum electrolytes",
+      "Serum creatinine and eGFR",
+      "Fasting blood glucose or HbA1c",
+      "Lipid profile",
+      "Urinalysis (proteinuria)",
+      "Urine albumin-to-creatinine ratio"
+    ],
+    "imaging": [
+      "ECG (left ventricular hypertrophy)",
+      "Echocardiography (target organ damage, if indicated)"
+    ],
+    "diagnosticCriteria": [
+      "Systolic BP ≥ 130 mmHg and/or diastolic BP ≥ 80 mmHg",
+      "Confirmation with repeat measurements or home BP monitoring",
+      "Exclusion of secondary causes when suspected"
+    ]
+  },
+
+  "etiology": {
+    "summary": "Hypertension arises from a combination of genetic, environmental, and physiological factors affecting vascular resistance and volume regulation.",
+    "primary": "Essential (primary) hypertension",
+    "secondary": "Chronic kidney disease, renal artery stenosis, endocrine disorders, obstructive sleep apnea, medications"
+  },
+
+  "types": [
+    {
+      "name": "Primary (Essential) Hypertension",
+      "description": "Hypertension without an identifiable secondary cause.",
+      "details": "Accounts for approximately 90–95% of cases; associated with lifestyle and genetic factors."
+    },
+    {
+      "name": "Secondary Hypertension",
+      "description": "Hypertension due to an underlying identifiable cause.",
+      "details": "Common causes include renal disease, endocrine disorders, and medication use."
+    },
+    {
+      "name": "Isolated Systolic Hypertension",
+      "description": "Elevated systolic BP with normal diastolic BP.",
+      "details": "Common in elderly patients due to arterial stiffness."
+    },
+    {
+      "name": "Resistant Hypertension",
+      "description": "Blood pressure uncontrolled despite use of three antihypertensive agents.",
+      "details": "Often requires evaluation for adherence, secondary causes, and optimized combination therapy."
+    },
+    {
+      "name": "White Coat Hypertension",
+      "description": "Elevated BP readings in clinical settings only.",
+      "details": "Confirmed by normal home or ambulatory BP monitoring."
+    },
+    {
+      "name": "Hypertensive Urgency",
+      "description": "Severely elevated BP without acute target organ damage.",
+      "details": "Requires prompt oral therapy and close follow-up."
+    },
+    {
+      "name": "Hypertensive Emergency",
+      "description": "Severely elevated BP with acute target organ damage.",
+      "details": "Medical emergency requiring IV antihypertensive therapy."
+    }
+  ],
+
+  "signsAndSymptoms": [
+    "Often asymptomatic",
+    "Headache",
+    "Dizziness",
+    "Blurred vision",
+    "Chest pain (advanced disease)",
+    "Shortness of breath",
+    "Epistaxis (occasionally)"
+  ],
+
+  "pathophysiologySteps": [
+    "Increased systemic vascular resistance",
+    "Endothelial dysfunction",
+    "Activation of renin–angiotensin–aldosterone system",
+    "Sodium and water retention",
+    "Sustained elevation of arterial pressure",
+    "Progressive target organ damage"
+  ],
+
+  "riskFactors": [
+    "Advanced age",
+    "Family history of hypertension",
+    "Obesity",
+    "High sodium intake",
+    "Physical inactivity",
+    "Excess alcohol consumption",
+    "Diabetes mellitus",
+    "Chronic kidney disease"
+  ],
+
+  "complications": [
+    "Coronary artery disease",
+    "Heart failure",
+    "Stroke",
+    "Chronic kidney disease",
+    "Retinopathy",
+    "Peripheral arterial disease"
+  ],
+
+  "standardTreatment": [
+    {
+      "class": "First-Line Antihypertensives",
+      "drugs": "ACE inhibitors, ARBs, Thiazide diuretics, Calcium channel blockers",
+      "dosage": "Initiated based on BP level and comorbidities"
+    },
+    {
+      "class": "Combination Therapy",
+      "drugs": "ACE inhibitor or ARB + Thiazide or CCB",
+      "dosage": "Preferred for stage 2 hypertension"
+    },
+    {
+      "class": "Add-On Therapy",
+      "drugs": "Beta-blockers, Aldosterone antagonists",
+      "dosage": "Used in resistant hypertension or specific indications"
+    },
+    {
+      "class": "Hypertensive Emergency Management",
+      "drugs": "IV nitroprusside, Labetalol, Nicardipine",
+      "dosage": "Carefully titrated IV therapy"
+    }
+  ],
+
+  "lifestyleModifications": [
+    "Dietary sodium restriction",
+    "Weight reduction",
+    "Regular aerobic exercise",
+    "Limit alcohol intake",
+    "Smoking cessation",
+    "DASH diet adherence",
+    "Stress management"
+  ],
+
+  "searchKeywords": [
+    "hypertension",
+    "high blood pressure",
+    "essential hypertension",
+    "resistant hypertension",
+    "antihypertensive drugs",
+    "blood pressure control"
+  ]
+},"dyslipidemia": {
+  "name": "Dyslipidemia",
+  "definition": "A metabolic disorder characterized by abnormal levels of plasma lipids, including elevated total cholesterol, low-density lipoprotein cholesterol, triglycerides, and/or reduced high-density lipoprotein cholesterol, increasing the risk of atherosclerotic cardiovascular disease.",
+  "overview": "Dyslipidemia is a major modifiable risk factor for atherosclerotic cardiovascular disease (ASCVD). Management focuses on global cardiovascular risk reduction using lifestyle modification and evidence-based pharmacotherapy, primarily statins, with treatment intensity guided by ASCVD risk, comorbidities, and lipid levels.",
+  
+  "diagnosis": {
+    "summary": "Diagnosis is based on fasting or non-fasting lipid profile assessment and cardiovascular risk stratification.",
+    "goldStandard": "Serum lipid profile interpreted in the context of ASCVD risk.",
+    "labs": [
+      "Total cholesterol",
+      "LDL cholesterol",
+      "HDL cholesterol",
+      "Triglycerides",
+      "Non-HDL cholesterol",
+      "Liver function tests (baseline before therapy)",
+      "Creatine kinase (if myopathy risk)"
+    ],
+    "imaging": [
+      "Coronary artery calcium scoring (selected patients)"
+    ],
+    "diagnosticCriteria": [
+      "Elevated LDL-C and/or triglycerides",
+      "Low HDL-C",
+      "ASCVD risk-based indication for therapy"
+    ]
+  },
+
+  "etiology": {
+    "summary": "Dyslipidemia results from genetic abnormalities, lifestyle factors, or secondary medical conditions affecting lipid metabolism.",
+    "primary": "Genetic lipid metabolism disorders",
+    "secondary": "Diabetes mellitus, obesity, hypothyroidism, chronic kidney disease, alcohol use, medications"
+  },
+
+  "types": [
+    {
+      "name": "Primary Dyslipidemia",
+      "description": "Inherited disorders of lipid metabolism.",
+      "details": "Includes familial hypercholesterolemia and familial combined hyperlipidemia."
+    },
+    {
+      "name": "Secondary Dyslipidemia",
+      "description": "Dyslipidemia due to underlying disease or drugs.",
+      "details": "Common causes include diabetes, hypothyroidism, nephrotic syndrome, and corticosteroids."
+    },
+    {
+      "name": "Hypercholesterolemia",
+      "description": "Elevated LDL cholesterol levels.",
+      "details": "Strongly associated with atherosclerotic cardiovascular disease."
+    },
+    {
+      "name": "Hypertriglyceridemia",
+      "description": "Elevated triglyceride levels.",
+      "details": "Severe cases increase risk of acute pancreatitis."
+    },
+    {
+      "name": "Mixed Dyslipidemia",
+      "description": "Elevation of both cholesterol and triglycerides.",
+      "details": "Common in metabolic syndrome and type 2 diabetes."
+    },
+    {
+      "name": "Low HDL Cholesterol",
+      "description": "Reduced protective HDL levels.",
+      "details": "Associated with increased cardiovascular risk."
+    },
+    {
+      "name": "Familial Hypercholesterolemia",
+      "description": "Genetic disorder with very high LDL levels.",
+      "details": "High lifetime ASCVD risk; requires early and aggressive therapy."
+    }
+  ],
+
+  "signsAndSymptoms": [
+    "Usually asymptomatic",
+    "Xanthomas (familial forms)",
+    "Xanthelasma",
+    "Corneal arcus (premature cases)",
+    "Symptoms of cardiovascular disease in advanced stages"
+  ],
+
+  "pathophysiologySteps": [
+    "Abnormal lipid production or clearance",
+    "Elevated atherogenic lipoproteins",
+    "Endothelial dysfunction",
+    "Atherosclerotic plaque formation",
+    "Progressive vascular narrowing and plaque rupture"
+  ],
+
+  "riskFactors": [
+    "Family history of premature ASCVD",
+    "Obesity",
+    "Sedentary lifestyle",
+    "Unhealthy diet",
+    "Diabetes mellitus",
+    "Smoking",
+    "Hypertension"
+  ],
+
+  "complications": [
+    "Coronary artery disease",
+    "Myocardial infarction",
+    "Stroke",
+    "Peripheral arterial disease",
+    "Acute pancreatitis (severe hypertriglyceridemia)"
+  ],
+
+  "standardTreatment": [
+    {
+      "class": "HMG-CoA Reductase Inhibitors (Statins)",
+      "drugs": "Atorvastatin, Rosuvastatin",
+      "dosage": "Moderate- or high-intensity based on ASCVD risk"
+    },
+    {
+      "class": "Cholesterol Absorption Inhibitors",
+      "drugs": "Ezetimibe",
+      "dosage": "Added if LDL goals not achieved with statin alone"
+    },
+    {
+      "class": "PCSK9 Inhibitors",
+      "drugs": "Alirocumab, Evolocumab",
+      "dosage": "Used in very high-risk or familial hypercholesterolemia"
+    },
+    {
+      "class": "Fibrates",
+      "drugs": "Fenofibrate",
+      "dosage": "Used primarily for hypertriglyceridemia"
+    },
+    {
+      "class": "Omega-3 Fatty Acids",
+      "drugs": "Icosapent ethyl",
+      "dosage": "Used for elevated triglycerides with ASCVD risk"
+    }
+  ],
+
+  "lifestyleModifications": [
+    "Heart-healthy diet",
+    "Reduction of saturated and trans fats",
+    "Regular aerobic exercise",
+    "Weight management",
+    "Smoking cessation",
+    "Limit alcohol intake",
+    "Medication adherence and lipid monitoring"
+  ],
+
+  "searchKeywords": [
+    "dyslipidemia",
+    "hypercholesterolemia",
+    "hypertriglyceridemia",
+    "statins",
+    "ldl cholesterol",
+    "lipid disorder"
+  ]
+},"gerd": {
+  "name": "Gastroesophageal Reflux Disease (GERD)",
+  "definition": "A chronic gastrointestinal disorder characterized by reflux of gastric contents into the esophagus, resulting in troublesome symptoms and/or complications due to impaired esophageal clearance and lower esophageal sphincter dysfunction.",
+  "overview": "GERD occurs when reflux of acidic gastric contents causes symptoms such as heartburn and regurgitation or leads to esophageal mucosal injury. Management emphasizes lifestyle modification and acid suppression therapy, primarily with proton pump inhibitors, with treatment intensity guided by symptom severity, presence of complications, and response to therapy.",
+  
+  "diagnosis": {
+    "summary": "Diagnosis is primarily clinical and may be confirmed with endoscopy or reflux monitoring in selected patients.",
+    "goldStandard": "Upper gastrointestinal endoscopy for patients with alarm features or refractory symptoms.",
+    "labs": [
+      "Usually not required for diagnosis",
+      "Complete blood count (if anemia suspected)",
+      "Helicobacter pylori testing (selected patients)"
+    ],
+    "imaging": [
+      "Upper gastrointestinal endoscopy",
+      "24-hour esophageal pH monitoring",
+      "Esophageal manometry (pre-surgical evaluation)"
+    ],
+    "diagnosticCriteria": [
+      "Typical symptoms (heartburn, regurgitation)",
+      "Symptom improvement with proton pump inhibitor therapy",
+      "Endoscopic evidence of esophagitis or complications"
+    ]
+  },
+
+  "etiology": {
+    "summary": "GERD results from transient or sustained relaxation of the lower esophageal sphincter combined with impaired esophageal clearance.",
+    "primary": "Lower esophageal sphincter dysfunction",
+    "secondary": "Obesity, hiatal hernia, pregnancy, delayed gastric emptying, medications (anticholinergics, calcium channel blockers)"
+  },
+
+  "types": [
+    {
+      "name": "Non-Erosive Reflux Disease (NERD)",
+      "description": "GERD without visible esophageal mucosal injury.",
+      "details": "Most common form; symptoms present despite normal endoscopy."
+    },
+    {
+      "name": "Erosive Esophagitis",
+      "description": "GERD with endoscopic evidence of esophageal mucosal damage.",
+      "details": "Severity graded using Los Angeles classification."
+    },
+    {
+      "name": "Refractory GERD",
+      "description": "Persistent symptoms despite standard PPI therapy.",
+      "details": "May be due to poor adherence, non-acid reflux, or functional heartburn."
+    },
+    {
+      "name": "Nocturnal GERD",
+      "description": "GERD symptoms occurring predominantly at night.",
+      "details": "Associated with supine position and increased aspiration risk."
+    },
+    {
+      "name": "Extra-Esophageal GERD",
+      "description": "GERD presenting with atypical symptoms.",
+      "details": "Includes chronic cough, laryngitis, asthma-like symptoms, and chest pain."
+    },
+    {
+      "name": "GERD with Barrett’s Esophagus",
+      "description": "GERD complicated by intestinal metaplasia of the esophagus.",
+      "details": "Increases risk of esophageal adenocarcinoma and requires surveillance."
+    }
+  ],
+
+  "signsAndSymptoms": [
+    "Heartburn",
+    "Acid regurgitation",
+    "Chest discomfort",
+    "Dysphagia",
+    "Chronic cough",
+    "Hoarseness",
+    "Sore throat",
+    "Belching"
+  ],
+
+  "pathophysiologySteps": [
+    "Lower esophageal sphincter relaxation",
+    "Reflux of acidic gastric contents",
+    "Esophageal mucosal irritation",
+    "Inflammation and epithelial injury",
+    "Development of symptoms and complications"
+  ],
+
+  "riskFactors": [
+    "Obesity",
+    "Pregnancy",
+    "Hiatal hernia",
+    "Smoking",
+    "Alcohol consumption",
+    "High-fat meals",
+    "Certain medications"
+  ],
+
+  "complications": [
+    "Erosive esophagitis",
+    "Esophageal strictures",
+    "Barrett’s esophagus",
+    "Esophageal adenocarcinoma",
+    "Aspiration pneumonia"
+  ],
+
+  "standardTreatment": [
+    {
+      "class": "Lifestyle and Non-Pharmacologic Therapy",
+      "drugs": "Diet modification, head-of-bed elevation",
+      "dosage": "First-line for mild symptoms"
+    },
+    {
+      "class": "Proton Pump Inhibitors",
+      "drugs": "Omeprazole, Esomeprazole, Pantoprazole",
+      "dosage": "Once daily before meals; twice daily for refractory cases"
+    },
+    {
+      "class": "H2 Receptor Antagonists",
+      "drugs": "Famotidine",
+      "dosage": "Alternative for mild or nocturnal symptoms"
+    },
+    {
+      "class": "Antacids",
+      "drugs": "Aluminum hydroxide, Magnesium hydroxide",
+      "dosage": "Rapid symptom relief as needed"
+    },
+    {
+      "class": "Surgical / Endoscopic Therapy",
+      "drugs": "Fundoplication, endoscopic procedures",
+      "dosage": "For refractory or complicated GERD"
+    }
+  ],
+
+  "lifestyleModifications": [
+    "Weight reduction",
+    "Avoid large or late meals",
+    "Elevate head of bed",
+    "Avoid trigger foods (spicy, fatty foods, caffeine)",
+    "Smoking cessation",
+    "Limit alcohol intake",
+    "Adherence to prescribed therapy"
+  ],
+
+  "searchKeywords": [
+    "gerd",
+    "acid reflux",
+    "heartburn",
+    "erosive esophagitis",
+    "barrett esophagus",
+    "proton pump inhibitors"
+  ]
+},"type_2_diabetes_mellitus": {
+  "name": "Type 2 Diabetes Mellitus (T2DM)",
+  "definition": "A chronic metabolic disorder characterized by hyperglycemia due to insulin resistance combined with a relative deficiency of insulin secretion.",
+  "overview": "Type 2 Diabetes Mellitus is a progressive disease driven by insulin resistance in peripheral tissues and inadequate compensatory insulin secretion. It is strongly associated with obesity, sedentary lifestyle, and genetic predisposition. Management emphasizes lifestyle modification, patient-centered pharmacotherapy, cardiovascular and renal risk reduction, and prevention of microvascular and macrovascular complications.",
+  
+  "diagnosis": {
+    "summary": "Diagnosis is based on standardized plasma glucose or HbA1c criteria confirmed on repeat testing when appropriate.",
+    "goldStandard": "Hemoglobin A1c ≥ 6.5% or fasting plasma glucose ≥ 126 mg/dL.",
+    "labs": [
+      "Hemoglobin A1c",
+      "Fasting plasma glucose",
+      "Random plasma glucose",
+      "Oral glucose tolerance test (2-hour value)",
+      "Lipid profile",
+      "Serum creatinine and eGFR",
+      "Urine albumin-to-creatinine ratio"
+    ],
+    "imaging": [
+      "Fundoscopic examination (retinopathy screening)",
+      "ECG (cardiovascular risk assessment)"
+    ],
+    "diagnosticCriteria": [
+      "HbA1c ≥ 6.5%",
+      "Fasting plasma glucose ≥ 126 mg/dL",
+      "2-hour plasma glucose ≥ 200 mg/dL during OGTT",
+      "Random plasma glucose ≥ 200 mg/dL with classic symptoms"
+    ]
+  },
+
+  "etiology": {
+    "summary": "T2DM develops due to a combination of insulin resistance and progressive beta-cell dysfunction.",
+    "primary": "Insulin resistance with relative insulin deficiency",
+    "secondary": "Obesity, genetic predisposition, sedentary lifestyle, aging, medications (glucocorticoids, antipsychotics)"
+  },
+
+  "types": [
+    {
+      "name": "Newly Diagnosed Type 2 Diabetes",
+      "description": "Early-stage diabetes at first diagnosis.",
+      "details": "Often managed initially with lifestyle modification and metformin unless contraindicated."
+    },
+    {
+      "name": "Predominantly Insulin-Resistant T2DM",
+      "description": "Diabetes driven mainly by insulin resistance.",
+      "details": "Common in obese patients; responds well to metformin and insulin sensitizers."
+    },
+    {
+      "name": "Insulin-Deficient Type 2 Diabetes",
+      "description": "Advanced T2DM with significant beta-cell failure.",
+      "details": "Often requires insulin therapy for glycemic control."
+    },
+    {
+      "name": "T2DM with Cardiovascular Disease",
+      "description": "Diabetes with established ASCVD.",
+      "details": "Requires agents with proven cardiovascular benefit such as SGLT2 inhibitors or GLP-1 receptor agonists."
+    },
+    {
+      "name": "T2DM with Chronic Kidney Disease",
+      "description": "Diabetes complicated by renal impairment.",
+      "details": "Therapy selection guided by eGFR; SGLT2 inhibitors preferred when appropriate."
+    },
+    {
+      "name": "Poorly Controlled Type 2 Diabetes",
+      "description": "Persistent hyperglycemia despite therapy.",
+      "details": "May require combination injectable therapy or insulin intensification."
+    }
+  ],
+
+  "signsAndSymptoms": [
+    "Polyuria",
+    "Polydipsia",
+    "Polyphagia",
+    "Unintentional weight loss",
+    "Fatigue",
+    "Blurred vision",
+    "Recurrent infections",
+    "Delayed wound healing"
+  ],
+
+  "pathophysiologySteps": [
+    "Peripheral insulin resistance",
+    "Compensatory hyperinsulinemia",
+    "Progressive beta-cell dysfunction",
+    "Reduced insulin secretion",
+    "Chronic hyperglycemia",
+    "Microvascular and macrovascular damage"
+  ],
+
+  "riskFactors": [
+    "Obesity",
+    "Family history of diabetes",
+    "Sedentary lifestyle",
+    "Advanced age",
+    "Hypertension",
+    "Dyslipidemia",
+    "History of gestational diabetes"
+  ],
+
+  "complications": [
+    "Diabetic retinopathy",
+    "Diabetic nephropathy",
+    "Diabetic neuropathy",
+    "Coronary artery disease",
+    "Stroke",
+    "Peripheral arterial disease",
+    "Diabetic foot ulcers"
+  ],
+
+  "standardTreatment": [
+    {
+      "class": "Lifestyle Modification",
+      "drugs": "Dietary therapy, physical activity, weight reduction",
+      "dosage": "Initiated in all patients at diagnosis"
+    },
+    {
+      "class": "Biguanides",
+      "drugs": "Metformin",
+      "dosage": "First-line pharmacotherapy unless contraindicated"
+    },
+    {
+      "class": "SGLT2 Inhibitors",
+      "drugs": "Empagliflozin, Dapagliflozin",
+      "dosage": "Preferred in patients with ASCVD, HF, or CKD"
+    },
+    {
+      "class": "GLP-1 Receptor Agonists",
+      "drugs": "Liraglutide, Semaglutide",
+      "dosage": "Used for weight loss and cardiovascular benefit"
+    },
+    {
+      "class": "DPP-4 Inhibitors",
+      "drugs": "Sitagliptin, Linagliptin",
+      "dosage": "Weight-neutral option with low hypoglycemia risk"
+    },
+    {
+      "class": "Insulin Therapy",
+      "drugs": "Basal and prandial insulin",
+      "dosage": "Used in severe hyperglycemia or beta-cell failure"
+    }
+  ],
+
+  "lifestyleModifications": [
+    "Medical nutrition therapy",
+    "Regular aerobic and resistance exercise",
+    "Weight reduction",
+    "Smoking cessation",
+    "Limit alcohol intake",
+    "Regular blood glucose monitoring",
+    "Adherence to long-term therapy"
+  ],
+
+  "searchKeywords": [
+    "type 2 diabetes mellitus",
+    "t2dm",
+    "hyperglycemia",
+    "insulin resistance",
+    "metformin",
+    "antidiabetic drugs"
+  ]
+},"heart_failure": {
+  "name": "Heart Failure (HF)",
+  "definition": "A complex clinical syndrome resulting from structural or functional cardiac abnormalities that impair the heart’s ability to fill with or eject blood adequately to meet the body’s metabolic demands.",
+  "overview": "Heart Failure is a progressive condition characterized by neurohormonal activation, fluid retention, and reduced cardiac output. It is classified based on left ventricular ejection fraction and clinical presentation. Management focuses on symptom relief, prevention of hospitalization, reduction of mortality, and treatment of underlying causes using guideline-directed medical therapy (GDMT).",
+  
+  "diagnosis": {
+    "summary": "Diagnosis is based on clinical features supported by imaging and biomarker assessment.",
+    "goldStandard": "Echocardiography to assess left ventricular ejection fraction and structural abnormalities.",
+    "labs": [
+      "B-type natriuretic peptide (BNP) or NT-proBNP",
+      "Serum electrolytes",
+      "Serum creatinine and eGFR",
+      "Liver function tests",
+      "Complete blood count"
+    ],
+    "imaging": [
+      "Echocardiography",
+      "Chest X-ray",
+      "ECG"
+    ],
+    "diagnosticCriteria": [
+      "Typical symptoms (dyspnea, fatigue, edema)",
+      "Objective evidence of cardiac dysfunction",
+      "Elevated natriuretic peptides",
+      "Structural or functional abnormalities on imaging"
+    ]
+  },
+
+  "etiology": {
+    "summary": "Heart Failure develops due to conditions that damage or overload the myocardium.",
+    "primary": "Ischemic heart disease, hypertension",
+    "secondary": "Cardiomyopathies, valvular heart disease, diabetes mellitus, arrhythmias, myocarditis"
+  },
+
+  "types": [
+    {
+      "name": "Heart Failure with Reduced Ejection Fraction (HFrEF)",
+      "description": "HF with left ventricular ejection fraction ≤ 40%.",
+      "details": "Characterized by systolic dysfunction; strong evidence supports multiple mortality-reducing therapies."
+    },
+    {
+      "name": "Heart Failure with Preserved Ejection Fraction (HFpEF)",
+      "description": "HF with ejection fraction ≥ 50%.",
+      "details": "Characterized by diastolic dysfunction; treatment focuses on symptom control and comorbidity management."
+    },
+    {
+      "name": "Heart Failure with Mildly Reduced Ejection Fraction (HFmrEF)",
+      "description": "HF with ejection fraction 41–49%.",
+      "details": "Shares features of both HFrEF and HFpEF; may benefit from HFrEF therapies."
+    },
+    {
+      "name": "Acute Decompensated Heart Failure",
+      "description": "Sudden or gradual worsening of HF symptoms.",
+      "details": "Common cause of hospitalization; requires IV diuretics and hemodynamic stabilization."
+    },
+    {
+      "name": "Chronic Stable Heart Failure",
+      "description": "HF with stable symptoms on optimized therapy.",
+      "details": "Managed with long-term GDMT and lifestyle measures."
+    },
+    {
+      "name": "Right-Sided Heart Failure",
+      "description": "Failure of the right ventricle.",
+      "details": "Leads to systemic congestion, hepatomegaly, ascites, and peripheral edema."
+    }
+  ],
+
+  "signsAndSymptoms": [
+    "Dyspnea on exertion",
+    "Orthopnea",
+    "Paroxysmal nocturnal dyspnea",
+    "Peripheral edema",
+    "Fatigue",
+    "Weight gain due to fluid retention",
+    "Nocturia",
+    "Reduced exercise tolerance"
+  ],
+
+  "pathophysiologySteps": [
+    "Myocardial injury or pressure overload",
+    "Reduced cardiac output",
+    "Activation of sympathetic nervous system",
+    "Activation of renin–angiotensin–aldosterone system",
+    "Sodium and water retention",
+    "Ventricular remodeling and progression of HF"
+  ],
+
+  "riskFactors": [
+    "Hypertension",
+    "Coronary artery disease",
+    "Diabetes mellitus",
+    "Obesity",
+    "Smoking",
+    "Advanced age",
+    "Valvular heart disease"
+  ],
+
+  "complications": [
+    "Recurrent hospitalizations",
+    "Arrhythmias",
+    "Thromboembolism",
+    "Renal dysfunction",
+    "Cardiogenic shock",
+    "Sudden cardiac death"
+  ],
+
+  "standardTreatment": [
+    {
+      "class": "Neurohormonal Modulators",
+      "drugs": "ACE inhibitors, ARBs, ARNI (sacubitril/valsartan)",
+      "dosage": "Foundation therapy for HFrEF"
+    },
+    {
+      "class": "Beta-Blockers",
+      "drugs": "Carvedilol, Metoprolol succinate, Bisoprolol",
+      "dosage": "Initiated at low dose and titrated upward"
+    },
+    {
+      "class": "Mineralocorticoid Receptor Antagonists",
+      "drugs": "Spironolactone, Eplerenone",
+      "dosage": "Added in symptomatic HFrEF with preserved renal function"
+    },
+    {
+      "class": "SGLT2 Inhibitors",
+      "drugs": "Dapagliflozin, Empagliflozin",
+      "dosage": "Reduce HF hospitalization and mortality"
+    },
+    {
+      "class": "Diuretics",
+      "drugs": "Furosemide, Torsemide",
+      "dosage": "Used for symptom relief from congestion"
+    },
+    {
+      "class": "Advanced Therapies",
+      "drugs": "Ivabradine, Hydralazine–isosorbide dinitrate, Devices",
+      "dosage": "Used in selected patients or refractory HF"
+    }
+  ],
+
+  "lifestyleModifications": [
+    "Sodium restriction",
+    "Fluid restriction (selected patients)",
+    "Daily weight monitoring",
+    "Regular moderate physical activity",
+    "Smoking cessation",
+    "Limit alcohol intake",
+    "Medication adherence and routine follow-up"
+  ],
+
+  "searchKeywords": [
+    "heart failure",
+    "hfrEF",
+    "hfpef",
+    "cardiac failure",
+    "fluid overload",
+    "gdmt heart failure"
+  ]
+},"chronic_kidney_disease": {
+  "name": "Chronic Kidney Disease (CKD)",
+  "definition": "A progressive loss of kidney structure or function lasting at least three months, characterized by reduced glomerular filtration rate and/or markers of kidney damage.",
+  "overview": "Chronic Kidney Disease is a long-term condition associated with increased cardiovascular risk, metabolic complications, and progression to end-stage kidney disease. Management focuses on slowing disease progression, treating complications, optimizing cardiovascular risk reduction, and adjusting pharmacotherapy based on renal function.",
+  
+  "diagnosis": {
+    "summary": "Diagnosis is based on reduced kidney function or evidence of kidney damage persisting for at least three months.",
+    "goldStandard": "Estimated glomerular filtration rate (eGFR) assessment with confirmation over time.",
+    "labs": [
+      "Serum creatinine and eGFR",
+      "Urine albumin-to-creatinine ratio (ACR)",
+      "Urinalysis",
+      "Serum electrolytes",
+      "Serum bicarbonate",
+      "Hemoglobin",
+      "Calcium, phosphate, and parathyroid hormone"
+    ],
+    "imaging": [
+      "Ultrasound kidneys",
+      "CT or MRI (selected cases)"
+    ],
+    "diagnosticCriteria": [
+      "eGFR < 60 mL/min/1.73 m² for ≥ 3 months",
+      "Albuminuria (ACR ≥ 30 mg/g)",
+      "Structural abnormalities on imaging",
+      "Persistent urinary abnormalities"
+    ]
+  },
+
+  "etiology": {
+    "summary": "CKD results from chronic conditions that damage renal parenchyma and impair nephron function.",
+    "primary": "Diabetes mellitus, hypertension",
+    "secondary": "Glomerulonephritis, polycystic kidney disease, obstructive uropathy, chronic interstitial nephritis, autoimmune diseases"
+  },
+
+  "types": [
+    {
+      "name": "CKD Stage 1",
+      "description": "Normal or increased eGFR with evidence of kidney damage.",
+      "details": "eGFR ≥ 90 mL/min/1.73 m² with albuminuria or structural abnormalities."
+    },
+    {
+      "name": "CKD Stage 2",
+      "description": "Mild reduction in kidney function.",
+      "details": "eGFR 60–89 mL/min/1.73 m² with evidence of kidney damage."
+    },
+    {
+      "name": "CKD Stage 3a",
+      "description": "Mild to moderate reduction in eGFR.",
+      "details": "eGFR 45–59 mL/min/1.73 m²; early metabolic complications may appear."
+    },
+    {
+      "name": "CKD Stage 3b",
+      "description": "Moderate to severe reduction in eGFR.",
+      "details": "eGFR 30–44 mL/min/1.73 m²; higher cardiovascular and progression risk."
+    },
+    {
+      "name": "CKD Stage 4",
+      "description": "Severe reduction in kidney function.",
+      "details": "eGFR 15–29 mL/min/1.73 m²; preparation for renal replacement therapy required."
+    },
+    {
+      "name": "CKD Stage 5 (End-Stage Kidney Disease)",
+      "description": "Kidney failure requiring renal replacement therapy.",
+      "details": "eGFR < 15 mL/min/1.73 m²; dialysis or transplantation indicated."
+    },
+    {
+      "name": "Albuminuric CKD",
+      "description": "CKD with significant proteinuria.",
+      "details": "Associated with faster progression and higher cardiovascular risk."
+    },
+    {
+      "name": "Non-Albuminuric CKD",
+      "description": "CKD without significant albuminuria.",
+      "details": "Common in hypertensive and elderly patients."
+    }
+  ],
+
+  "signsAndSymptoms": [
+    "Often asymptomatic in early stages",
+    "Fatigue",
+    "Edema",
+    "Nocturia",
+    "Decreased appetite",
+    "Nausea",
+    "Pruritus",
+    "Muscle cramps",
+    "Uremic symptoms in advanced disease"
+  ],
+
+  "pathophysiologySteps": [
+    "Initial nephron injury",
+    "Compensatory hyperfiltration of remaining nephrons",
+    "Progressive glomerulosclerosis",
+    "Decline in GFR",
+    "Accumulation of uremic toxins",
+    "Metabolic and cardiovascular complications"
+  ],
+
+  "riskFactors": [
+    "Diabetes mellitus",
+    "Hypertension",
+    "Cardiovascular disease",
+    "Family history of kidney disease",
+    "Advanced age",
+    "Smoking",
+    "Obesity",
+    "Nephrotoxic drug exposure"
+  ],
+
+  "complications": [
+    "Cardiovascular disease",
+    "Anemia of CKD",
+    "Mineral and bone disorder",
+    "Electrolyte imbalances",
+    "Metabolic acidosis",
+    "Fluid overload",
+    "Progression to end-stage kidney disease"
+  ],
+
+  "standardTreatment": [
+    {
+      "class": "Renin–Angiotensin System Inhibitors",
+      "drugs": "ACE inhibitors, ARBs",
+      "dosage": "First-line in albuminuric CKD to slow progression"
+    },
+    {
+      "class": "SGLT2 Inhibitors",
+      "drugs": "Dapagliflozin, Empagliflozin",
+      "dosage": "Reduce CKD progression and cardiovascular events"
+    },
+    {
+      "class": "Blood Pressure Control",
+      "drugs": "Thiazide or loop diuretics, Calcium channel blockers",
+      "dosage": "Target BP individualized based on comorbidities"
+    },
+    {
+      "class": "Anemia Management",
+      "drugs": "Iron therapy, Erythropoiesis-stimulating agents",
+      "dosage": "Used based on hemoglobin levels and iron status"
+    },
+    {
+      "class": "CKD-Mineral Bone Disorder Therapy",
+      "drugs": "Phosphate binders, Vitamin D analogs",
+      "dosage": "Used to control calcium–phosphate balance"
+    },
+    {
+      "class": "Renal Replacement Therapy",
+      "drugs": "Hemodialysis, Peritoneal dialysis, Kidney transplantation",
+      "dosage": "Indicated in end-stage kidney disease"
+    }
+  ],
+
+  "lifestyleModifications": [
+    "Dietary sodium restriction",
+    "Protein intake adjustment",
+    "Blood glucose and BP control",
+    "Avoid nephrotoxic medications",
+    "Smoking cessation",
+    "Regular monitoring of kidney function",
+    "Vaccination as appropriate"
+  ],
+
+  "searchKeywords": [
+    "chronic kidney disease",
+    "ckd",
+    "renal failure",
+    "eGFR",
+    "albuminuria",
+    "end stage kidney disease"
+  ]
+},"atrial_fibrillation": {
+  "name": "Atrial Fibrillation (AF)",
+  "definition": "A supraventricular tachyarrhythmia characterized by uncoordinated atrial activation leading to ineffective atrial contraction and an irregularly irregular ventricular response.",
+  "overview": "Atrial Fibrillation is the most common sustained cardiac arrhythmia and is associated with increased risk of stroke, heart failure, and mortality. Management focuses on three pillars: stroke prevention with anticoagulation, ventricular rate control, and rhythm control when indicated, using a patient-centered approach guided by symptoms, comorbidities, and AF subtype.",
+  
+  "diagnosis": {
+    "summary": "Diagnosis is confirmed by electrocardiographic documentation of AF.",
+    "goldStandard": "12-lead ECG demonstrating irregularly irregular rhythm without discrete P waves.",
+    "labs": [
+      "Thyroid-stimulating hormone (TSH)",
+      "Serum electrolytes (K+, Mg2+)",
+      "Serum creatinine and eGFR",
+      "Liver function tests",
+      "Complete blood count"
+    ],
+    "imaging": [
+      "Echocardiography (left atrial size, valvular disease, LVEF)",
+      "Transesophageal echocardiography (pre-cardioversion, when indicated)"
+    ],
+    "diagnosticCriteria": [
+      "ECG documentation of AF lasting ≥ 30 seconds",
+      "Irregularly irregular R–R intervals",
+      "Absence of consistent P waves"
+    ]
+  },
+
+  "etiology": {
+    "summary": "AF develops due to structural and electrical remodeling of the atria triggered by cardiovascular and systemic conditions.",
+    "primary": "Hypertension, coronary artery disease, heart failure",
+    "secondary": "Valvular heart disease, hyperthyroidism, obesity, obstructive sleep apnea, alcohol use, postoperative states"
+  },
+
+  "types": [
+    {
+      "name": "Paroxysmal Atrial Fibrillation",
+      "description": "AF that terminates spontaneously or with intervention within 7 days.",
+      "details": "Episodes are intermittent; rhythm control may be considered in symptomatic patients."
+    },
+    {
+      "name": "Persistent Atrial Fibrillation",
+      "description": "AF lasting longer than 7 days.",
+      "details": "Often requires pharmacologic or electrical cardioversion."
+    },
+    {
+      "name": "Long-Standing Persistent Atrial Fibrillation",
+      "description": "Continuous AF lasting more than 12 months.",
+      "details": "Rhythm control is more challenging; rate control commonly favored."
+    },
+    {
+      "name": "Permanent Atrial Fibrillation",
+      "description": "AF accepted by patient and clinician with no further rhythm control attempts.",
+      "details": "Management focuses on rate control and anticoagulation."
+    },
+    {
+      "name": "Valvular Atrial Fibrillation",
+      "description": "AF associated with moderate-to-severe mitral stenosis or mechanical heart valves.",
+      "details": "Requires warfarin for anticoagulation; DOACs are contraindicated."
+    },
+    {
+      "name": "Non-Valvular Atrial Fibrillation",
+      "description": "AF without significant mitral stenosis or mechanical valves.",
+      "details": "DOACs are preferred over warfarin for stroke prevention."
+    }
+  ],
+
+  "signsAndSymptoms": [
+    "Palpitations",
+    "Irregular heartbeat",
+    "Dyspnea",
+    "Fatigue",
+    "Dizziness or lightheadedness",
+    "Chest discomfort",
+    "Exercise intolerance",
+    "Syncope (rare)"
+  ],
+
+  "pathophysiologySteps": [
+    "Atrial structural and electrical remodeling",
+    "Ectopic atrial firing (often from pulmonary veins)",
+    "Loss of organized atrial contraction",
+    "Irregular ventricular response",
+    "Atrial stasis and thrombus formation",
+    "Increased risk of embolic stroke"
+  ],
+
+  "riskFactors": [
+    "Advanced age",
+    "Hypertension",
+    "Heart failure",
+    "Diabetes mellitus",
+    "Obesity",
+    "Alcohol consumption",
+    "Sleep apnea",
+    "Valvular heart disease"
+  ],
+
+  "complications": [
+    "Ischemic stroke",
+    "Systemic thromboembolism",
+    "Heart failure exacerbation",
+    "Tachycardia-induced cardiomyopathy",
+    "Bleeding due to anticoagulation"
+  ],
+
+  "standardTreatment": [
+    {
+      "class": "Stroke Prevention (Anticoagulation)",
+      "drugs": "Apixaban, Rivaroxaban, Dabigatran, Warfarin",
+      "dosage": "Initiated based on CHA2DS2-VASc score and bleeding risk"
+    },
+    {
+      "class": "Rate Control Agents",
+      "drugs": "Beta-blockers, Diltiazem, Verapamil, Digoxin",
+      "dosage": "Target resting HR < 80–110 bpm depending on symptoms"
+    },
+    {
+      "class": "Rhythm Control (Antiarrhythmics)",
+      "drugs": "Amiodarone, Flecainide, Propafenone, Sotalol",
+      "dosage": "Selected based on structural heart disease and renal function"
+    },
+    {
+      "class": "Cardioversion",
+      "drugs": "Electrical or pharmacologic cardioversion",
+      "dosage": "Used in symptomatic or hemodynamically unstable patients"
+    },
+    {
+      "class": "Catheter Ablation",
+      "drugs": "Pulmonary vein isolation",
+      "dosage": "Considered in symptomatic AF refractory to drug therapy"
+    }
+  ],
+
+  "lifestyleModifications": [
+    "Weight reduction",
+    "Blood pressure control",
+    "Limit alcohol intake",
+    "Management of sleep apnea",
+    "Regular physical activity",
+    "Medication adherence",
+    "Regular INR monitoring if on warfarin"
+  ],
+
+  "searchKeywords": [
+    "atrial fibrillation",
+    "af",
+    "irregular heartbeat",
+    "anticoagulation",
+    "doac",
+    "stroke prevention"
+  ]
+}
+}

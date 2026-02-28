@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DR.PHARMA | Admin Command Center</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        glass: "rgba(255, 255, 255, 0.7)",
+                        glassBorder: "rgba(255, 255, 255, 0.5)",
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Shared Design System with Index.html */
+        body {
+            background-color: #f0f4f8;
+            background-image: 
+                radial-gradient(at 0% 0%, rgba(59, 130, 246, 0.15) 0px, transparent 50%), 
+                radial-gradient(at 100% 0%, rgba(139, 92, 246, 0.15) 0px, transparent 50%),
+                radial-gradient(at 100% 100%, rgba(59, 130, 246, 0.1) 0px, transparent 50%);
+            background-attachment: fixed;
+            height: 100vh;
+            overflow: hidden;
+            font-family: 'Inter', sans-serif;
+        }
+
+        /* Glass Effect */
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.6);
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 6px; height: 6px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+        ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+
+        .nav-item { transition: all 0.2s ease; border-left: 3px solid transparent; }
+        .nav-item.active {
+            background: linear-gradient(to right, #eff6ff, rgba(255,255,255,0));
+            border-left: 3px solid #3b82f6;
+            color: #2563eb;
+        }
+
+        /* Tag Input Animations */
+        @keyframes popIn { from { transform: scale(0.9); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+        .tag-item { animation: popIn 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+
+        /* Code Editor Font */
+        textarea.code-editor { font-family: 'JetBrains Mono', monospace; line-height: 1.5; }
+    </style>
+</head>
+<body class="text-slate-800 flex flex-col">
+
+    <nav class="h-16 bg-white/80 backdrop-blur-md border-b border-slate-200 flex items-center justify-between px-6 z-20 shadow-sm">
+        <div class="flex items-center gap-4">
+            <div class="w-10 h-10 bg-gradient-to-br from-blue-600 to-indigo-600 rounded-xl flex items-center justify-center text-white font-bold shadow-lg shadow-blue-500/30">
+                <i class="fa-solid fa-user-doctor"></i>
+            </div>
+            <div>
+                <h1 class="font-black text-lg tracking-tight leading-none text-slate-800">DR.PHARMA <span class="text-[10px] align-top bg-blue-100 text-blue-700 px-1.5 py-0.5 rounded ml-1 font-mono">ADMIN PRO</span></h1>
+                <p class="text-xs text-slate-500 font-medium">Database Management System</p>
+            </div>
+        </div>
+
+        <div class="flex items-center gap-3">
+            <div id="save-indicator" class="hidden text-xs font-bold text-amber-500 flex items-center gap-2 mr-4 bg-amber-50 px-3 py-1 rounded-full border border-amber-100">
+                <span class="relative flex h-2 w-2">
+                  <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75"></span>
+                  <span class="relative inline-flex rounded-full h-2 w-2 bg-amber-500"></span>
+                </span>
+                Unsaved Changes
+            </div>
+            
+            <div class="flex bg-slate-100 p-1 rounded-lg border border-slate-200">
+                <button onclick="switchContext('drugs')" id="btn-ctx-drugs" class="px-4 py-1.5 rounded-md text-xs font-bold transition-all shadow-sm bg-white text-blue-600">Drugs</button>
+                <button onclick="switchContext('disease')" id="btn-ctx-disease" class="px-4 py-1.5 rounded-md text-xs font-bold transition-all text-slate-500 hover:text-slate-700">Diseases</button>
+            </div>
+
+            <div class="h-6 w-px bg-slate-300 mx-2"></div>
+
+            <button onclick="downloadData()" class="group bg-emerald-50 text-emerald-600 border border-emerald-200 hover:bg-emerald-100 px-4 py-2 rounded-lg text-xs font-bold transition-all flex items-center gap-2">
+                <i class="fa-solid fa-download group-hover:translate-y-0.5 transition-transform"></i> Export
+            </button>
+            <label class="cursor-pointer group bg-slate-800 text-white hover:bg-slate-700 px-4 py-2 rounded-lg text-xs font-bold transition-all flex items-center gap-2 shadow-lg shadow-slate-500/20">
+                <i class="fa-solid fa-upload group-hover:-translate-y-0.5 transition-transform"></i> Import
+                <input type="file" hidden onchange="importJSON(event)">
+            </label>
+        </div>
+    </nav>
+
+    <div class="flex flex-1 overflow-hidden relative">
+        
+        <aside class="w-80 bg-white/80 backdrop-blur border-r border-slate-200 flex flex-col z-10 transition-all duration-300">
+            <div class="p-4 border-b border-slate-100 space-y-3">
+                <div class="relative group">
+                    <i class="fa-solid fa-search absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 group-focus-within:text-blue-500 transition-colors"></i>
+                    <input id="searchInput" onkeyup="filterList()" placeholder="Search records..." class="w-full pl-9 pr-4 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500/50 focus:border-blue-500 transition-all">
+                </div>
+                <button onclick="addNewItem()" class="w-full flex items-center justify-center gap-2 text-xs font-bold border border-dashed border-blue-400 text-blue-600 bg-blue-50 hover:bg-blue-100 py-2.5 rounded-lg transition-all">
+                    <i class="fa-solid fa-plus"></i> Create New Record
+                </button>
+            </div>
+            
+            <div id="sidebar-list" class="flex-1 overflow-y-auto p-2 space-y-1">
+                </div>
+
+            <div class="p-3 border-t border-slate-100 text-center bg-slate-50/50">
+                <span class="text-[10px] font-mono text-slate-400" id="record-count">Loading DB...</span>
+            </div>
+        </aside>
+
+        <main class="flex-1 flex flex-col bg-slate-50/50 relative overflow-hidden">
+            
+            <div id="empty-state" class="absolute inset-0 flex flex-col items-center justify-center z-0 animate-fade-in p-8 overflow-y-auto">
+                <div class="max-w-4xl w-full">
+                    <div class="text-center mb-10">
+                        <div class="w-20 h-20 bg-white rounded-3xl shadow-xl flex items-center justify-center mx-auto mb-6 rotate-3 hover:rotate-6 transition-transform">
+                            <i class="fa-solid fa-server text-4xl text-blue-600"></i>
+                        </div>
+                        <h2 class="text-3xl font-black text-slate-800 mb-2">Admin Dashboard</h2>
+                        <p class="text-slate-500 text-sm">Select a record from the sidebar to edit, or manage the database below.</p>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="glass-panel p-6 rounded-2xl flex items-center justify-between group cursor-default">
+                            <div>
+                                <div class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-1">Drug Database</div>
+                                <div class="text-4xl font-black text-slate-800 group-hover:text-blue-600 transition-colors" id="stat-drugs">0</div>
+                                <div class="text-xs text-slate-500 mt-1">Active Monographs</div>
+                            </div>
+                            <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center text-blue-600">
+                                <i class="fa-solid fa-pills text-xl"></i>
+                            </div>
+                        </div>
+
+                        <div class="glass-panel p-6 rounded-2xl flex items-center justify-between group cursor-default">
+                            <div>
+                                <div class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-1">Disease Protocols</div>
+                                <div class="text-4xl font-black text-slate-800 group-hover:text-green-600 transition-colors" id="stat-diseases">0</div>
+                                <div class="text-xs text-slate-500 mt-1">Clinical Guidelines</div>
+                            </div>
+                            <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center text-green-600">
+                                <i class="fa-solid fa-stethoscope text-xl"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="editor-container" class="hidden flex flex-col h-full z-10 bg-slate-50/30 backdrop-blur-sm">
+                
+                <header class="bg-white/90 border-b px-6 py-4 flex justify-between items-start shadow-sm z-20">
+                    <div>
+                        <div class="flex items-center gap-3 mb-1">
+                            <h2 id="editor-title" class="text-xl font-bold text-slate-900 truncate max-w-md">Untitled</h2>
+                            <span id="editor-badge" class="px-2 py-0.5 rounded text-[10px] font-bold bg-blue-100 text-blue-600 uppercase tracking-wide">Editing</span>
+                        </div>
+                        <div class="flex items-center gap-3 text-xs text-slate-500 font-mono">
+                            <span id="editor-id" class="bg-slate-100 px-1.5 rounded border border-slate-200">ID: --</span>
+                            <span id="editor-meta">Last Updated: --</span>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center gap-3">
+                        <div class="bg-slate-100 p-1 rounded-lg flex text-xs font-bold border border-slate-200">
+                            <button onclick="toggleEditorView('visual')" id="view-btn-visual" class="px-3 py-1.5 rounded bg-white shadow-sm text-slate-800 transition-all">Visual Form</button>
+                            <button onclick="toggleEditorView('json')" id="view-btn-json" class="px-3 py-1.5 rounded text-slate-500 hover:text-slate-700 transition-all">JSON Code</button>
+                        </div>
+                        
+                        <div class="h-6 w-px bg-slate-200 mx-1"></div>
+                        
+                        <button onclick="deleteCurrentItem()" class="text-red-500 hover:text-red-700 hover:bg-red-50 px-3 py-2 rounded-lg text-xs font-bold transition-all">
+                            <i class="fa-solid fa-trash mr-1"></i> Delete
+                        </button>
+                        <button onclick="saveCurrentItem()" class="bg-blue-600 hover:bg-blue-700 text-white px-5 py-2 rounded-lg text-xs font-bold shadow-lg shadow-blue-500/30 transition-all active:scale-95 flex items-center gap-2">
+                            <i class="fa-solid fa-save"></i> Save Changes
+                        </button>
+                    </div>
+                </header>
+
+                <div class="flex-1 overflow-y-auto custom-scrollbar relative bg-white">
+                    
+                    <div id="view-visual" class="p-8 max-w-5xl mx-auto space-y-8 pb-32">
+                        </div>
+
+                    <div id="view-json" class="hidden absolute inset-0 bg-[#1e1e1e]">
+                        <textarea id="json-textarea" class="code-editor w-full h-full bg-transparent text-[#d4d4d4] p-6 focus:outline-none resize-none text-sm border-none" spellcheck="false"></textarea>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <div id="toast" class="fixed bottom-6 right-6 bg-slate-800 text-white px-4 py-3 rounded-xl shadow-2xl transform translate-y-24 opacity-0 transition-all duration-300 flex items-center gap-3 z-50 border border-slate-700">
+        <div class="w-8 h-8 rounded-full bg-emerald-500/20 flex items-center justify-center text-emerald-400">
+            <i class="fa-solid fa-check"></i>
+        </div>
+        <div>
+            <h4 class="text-sm font-bold" id="toast-title">Success</h4>
+            <p class="text-xs text-slate-400" id="toast-msg">Operation completed.</p>
+        </div>
+    </div>
+
+<script>
+/**
+ * DR.PHARMA ADMIN CORE v3.0
+ * Advanced Features: Visual Array Editors (Tags), Live Validation, Smart Dashboard.
+ */
+
+// --- STATE MANAGEMENT ---
+const State = {
+    db: { drugs: {}, disease: {} },
+    context: 'drugs', // 'drugs' or 'disease'
+    currentId: null,
+    isDirty: false,
+    viewMode: 'visual'
+};
+
+// --- INITIALIZATION ---
+window.onload = async () => {
+    // 1. Crash Recovery
+    const saved = localStorage.getItem('drpharma_admin_backup');
+    if(saved) {
+        try {
+            const parsed = JSON.parse(saved);
+            if(parsed.drugs && parsed.disease) {
+                State.db = parsed;
+                showToast("Session Restored", "Data recovered from local backup.", "info");
+            } else { await loadExternalData(); }
+        } catch(e) { await loadExternalData(); }
+    } else {
+        await loadExternalData();
+    }
+    
+    updateDashboardStats();
+    renderSidebar();
+    
+    // Auto-save every 5s if dirty
+    setInterval(() => {
+        if(State.isDirty) localStorage.setItem('drpharma_admin_backup', JSON.stringify(State.db));
+    }, 5000);
+};
+
+async function loadExternalData() {
+    try {
+        const [d1, d2] = await Promise.all([
+            fetch('expanded_drugs.json'),
+            fetch('diseaseData.json')
+        ]);
+        if(d1.ok) State.db.drugs = await d1.json();
+        if(d2.ok) State.db.disease = await d2.json();
+    } catch(e) {
+        console.error("Load Error:", e);
+        showToast("Error", "Could not load JSON files.", "error");
+    }
+}
+
+// --- CORE ACTIONS ---
+function switchContext(ctx) {
+    if(State.isDirty && !confirm("Unsaved changes will be lost. Switch anyway?")) return;
+    State.context = ctx;
+    State.currentId = null;
+    State.isDirty = false;
+    
+    // UI Updates
+    document.querySelectorAll('[id^="btn-ctx-"]').forEach(btn => 
+        btn.className = "px-4 py-1.5 rounded-md text-xs font-bold transition-all text-slate-500 hover:text-slate-700");
+    document.getElementById(`btn-ctx-${ctx}`).className = "px-4 py-1.5 rounded-md text-xs font-bold transition-all shadow-sm bg-white text-blue-600";
+    
+    document.getElementById('editor-container').classList.add('hidden');
+    document.getElementById('empty-state').classList.remove('hidden');
+    
+    renderSidebar();
+}
+
+function markDirty() {
+    State.isDirty = true;
+    document.getElementById('save-indicator').classList.remove('hidden');
+}
+
+function markClean() {
+    State.isDirty = false;
+    document.getElementById('save-indicator').classList.add('hidden');
+    localStorage.setItem('drpharma_admin_backup', JSON.stringify(State.db));
+}
+
+function saveCurrentItem() {
+    if(!State.currentId) return;
+    let newData;
+    
+    // Scrape data based on active view
+    if(State.viewMode === 'json') {
+        try {
+            newData = JSON.parse(document.getElementById('json-textarea').value);
+        } catch(e) {
+            alert("Invalid JSON Syntax: " + e.message);
+            return;
+        }
+    } else {
+        newData = scrapeVisualForm();
+    }
+    
+    // Meta updates
+    newData.lastUpdated = new Date().toISOString();
+    newData.version = (State.db[State.context][State.currentId]?.version || 0) + 1;
+    
+    // Save
+    State.db[State.context][State.currentId] = newData;
+    markClean();
+    showToast("Saved", "Record updated successfully.");
+    renderSidebar(document.getElementById('searchInput').value);
+    loadItem(State.currentId); 
+    updateDashboardStats();
+}
+
+function deleteCurrentItem() {
+    if(!confirm(`Delete "${State.currentId}" permanently?`)) return;
+    delete State.db[State.context][State.currentId];
+    markClean();
+    switchContext(State.context); // Go back to dashboard
+    showToast("Deleted", "Record removed.", "error");
+    updateDashboardStats();
+}
+
+function addNewItem() {
+    const id = prompt("Enter Unique ID (e.g., 'metformin' or 'pneumonia'):");
+    if(!id) return;
+    const cleanId = id.trim().replace(/\s+/g, '_').toLowerCase();
+    
+    if(State.db[State.context][cleanId]) {
+        alert("ID already exists!");
+        return;
+    }
+    
+    State.db[State.context][cleanId] = {
+        name: "New Record",
+        created: new Date().toISOString(),
+        version: 1
+    };
+    
+    renderSidebar();
+    loadItem(cleanId);
+    showToast("Created", "New record initialized.");
+}
+
+function downloadData() {
+    const dataStr = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify(State.db[State.context], null, 4));
+    const dl = document.createElement('a');
+    dl.href = dataStr;
+    dl.download = `${State.context}_export_${new Date().toISOString().slice(0,10)}.json`;
+    dl.click();
+}
+
+function importJSON(event) {
+    const file = event.target.files[0];
+    if(!file) return;
+    const reader = new FileReader();
+    reader.onload = (e) => {
+        try {
+            const json = JSON.parse(e.target.result);
+            if(confirm(`Merge ${Object.keys(json).length} items? Overwrites existing IDs.`)) {
+                Object.assign(State.db[State.context], json);
+                renderSidebar();
+                updateDashboardStats();
+                showToast("Imported", "Database updated successfully.");
+            }
+        } catch(err) { alert("JSON Error: " + err.message); }
+    };
+    reader.readAsText(file);
+}
+
+// --- UI RENDERING ---
+function updateDashboardStats() {
+    document.getElementById('stat-drugs').textContent = Object.keys(State.db.drugs).length;
+    document.getElementById('stat-diseases').textContent = Object.keys(State.db.disease).length;
+}
+
+function renderSidebar(filter = '') {
+    const list = document.getElementById('sidebar-list');
+    list.innerHTML = '';
+    const data = State.db[State.context];
+    const keys = Object.keys(data).sort((a,b) => (data[a].name || a).localeCompare(data[b].name || b));
+    
+    document.getElementById('record-count').innerText = `${keys.length} Items`;
+
+    keys.forEach(key => {
+        const item = data[key];
+        const name = item.name || key;
+        if(filter && !name.toLowerCase().includes(filter.toLowerCase()) && !key.toLowerCase().includes(filter.toLowerCase())) return;
+        
+        const el = document.createElement('div');
+        el.className = `nav-item p-3 border-b border-slate-50 cursor-pointer hover:bg-slate-50 ${State.currentId === key ? 'active' : ''}`;
+        el.onclick = () => loadItem(key);
+        
+        // Status Dot Logic
+        let statusColor = 'bg-emerald-400';
+        let statusTitle = 'Complete';
+        
+        if(!item.name) { statusColor = 'bg-red-500'; statusTitle = 'Invalid Name'; }
+        else if(State.context === 'drugs' && (!item.dose || !item.indications)) { statusColor = 'bg-amber-400'; statusTitle = 'Missing Clinical Data'; }
+        
+        el.innerHTML = `
+            <div class="flex justify-between items-center">
+                <span class="font-semibold text-sm text-slate-700 truncate pr-2">${name}</span>
+                <div class="w-2 h-2 rounded-full ${statusColor} shadow-sm" title="${statusTitle}"></div>
+            </div>
+            <div class="text-[10px] text-slate-400 font-mono mt-0.5 truncate">${key}</div>
+        `;
+        list.appendChild(el);
+    });
+}
+
+function filterList() { renderSidebar(document.getElementById('searchInput').value); }
+
+function loadItem(id) {
+    if(State.isDirty && !confirm("Discard changes?")) return;
+    State.currentId = id;
+    State.isDirty = false;
+    markClean();
+    
+    const data = State.db[State.context][id];
+    
+    document.getElementById('empty-state').classList.add('hidden');
+    document.getElementById('editor-container').classList.remove('hidden');
+    
+    document.getElementById('editor-title').innerText = data.name || id;
+    document.getElementById('editor-id').innerText = `ID: ${id}`;
+    
+    renderVisualForm(data);
+    document.getElementById('json-textarea').value = JSON.stringify(data, null, 4);
+    
+    renderSidebar(document.getElementById('searchInput').value);
+}
+
+function toggleEditorView(mode) {
+    State.viewMode = mode;
+    const vDiv = document.getElementById('view-visual');
+    const jDiv = document.getElementById('view-json');
+    const vBtn = document.getElementById('view-btn-visual');
+    const jBtn = document.getElementById('view-btn-json');
+    
+    if(mode === 'visual') {
+        try {
+            const data = JSON.parse(document.getElementById('json-textarea').value);
+            renderVisualForm(data);
+            vDiv.classList.remove('hidden');
+            jDiv.classList.add('hidden');
+            vBtn.className = "px-3 py-1.5 rounded bg-white shadow-sm text-slate-800 transition-all";
+            jBtn.className = "px-3 py-1.5 rounded text-slate-500 hover:text-slate-700 transition-all";
+        } catch(e) { alert("Fix JSON Syntax Error first!"); }
+    } else {
+        const data = scrapeVisualForm();
+        document.getElementById('json-textarea').value = JSON.stringify(data, null, 4);
+        vDiv.classList.add('hidden');
+        jDiv.classList.remove('hidden');
+        vBtn.className = "px-3 py-1.5 rounded text-slate-500 hover:text-slate-700 transition-all";
+        jBtn.className = "px-3 py-1.5 rounded bg-white shadow-sm text-slate-800 transition-all";
+    }
+}
+
+// --- ADVANCED VISUAL FORM BUILDER ---
+function renderVisualForm(data) {
+    const container = document.getElementById('view-visual');
+    container.innerHTML = '';
+    
+    // Sort keys: Primitives first, then Arrays, then Objects
+    const keys = Object.keys(data).sort((a,b) => {
+        const typeA = Array.isArray(data[a]) ? 2 : typeof data[a] === 'object' ? 3 : 1;
+        const typeB = Array.isArray(data[b]) ? 2 : typeof data[b] === 'object' ? 3 : 1;
+        return typeA - typeB;
+    });
+
+    // Helper to create section headers
+    const addSection = (title, icon) => {
+        const h = document.createElement('div');
+        h.className = "flex items-center gap-2 border-b border-slate-200 pb-2 mt-6 mb-4";
+        h.innerHTML = `<i class="fa-solid ${icon} text-slate-400"></i><h3 class="text-sm font-bold text-slate-500 uppercase tracking-wider">${title}</h3>`;
+        container.appendChild(h);
+    }
+
+    addSection("Basic Details", "fa-id-card");
+    const grid = document.createElement('div');
+    grid.className = "grid grid-cols-1 md:grid-cols-2 gap-6";
+    container.appendChild(grid);
+
+    keys.forEach(key => {
+        const val = data[key];
+        if(key === 'version' || key === 'lastUpdated') return;
+        
+        // 1. PRIMITIVE FIELDS (Strings/Numbers)
+        if(typeof val !== 'object' || val === null) {
+            const wrap = document.createElement('div');
+            wrap.className = "space-y-1";
+            wrap.innerHTML = `<label class="text-xs font-bold text-slate-500 uppercase">${key.replace(/([A-Z])/g, ' $1')}</label>`;
+            
+            const input = document.createElement((val && val.length > 60) ? 'textarea' : 'input');
+            input.className = "w-full p-3 bg-slate-50 border border-slate-200 rounded-lg text-sm focus:ring-2 focus:ring-blue-500 focus:bg-white outline-none transition-all";
+            if(input.tagName === 'TEXTAREA') input.rows = 4;
+            input.value = val || '';
+            input.dataset.key = key;
+            input.oninput = markDirty;
+            
+            wrap.appendChild(input);
+            grid.appendChild(wrap);
+        }
+    });
+
+    addSection("Clinical Data & Arrays", "fa-list-ul");
+    
+    keys.forEach(key => {
+        const val = data[key];
+        
+        // 2. ARRAYS (The Advanced Tag Input)
+        if(Array.isArray(val)) {
+            const wrap = document.createElement('div');
+            wrap.className = "bg-white p-4 rounded-xl border border-slate-200 shadow-sm";
+            wrap.innerHTML = `<div class="mb-3 flex justify-between"><label class="text-sm font-bold text-blue-700 capitalize"><i class="fa-solid fa-tags mr-2"></i>${key.replace(/([A-Z])/g, ' $1')}</label><span class="text-[10px] bg-slate-100 px-2 rounded text-slate-500 uppercase">List</span></div>`;
+            
+            const tagContainer = document.createElement('div');
+            tagContainer.className = "flex flex-wrap gap-2 p-2 bg-slate-50 rounded-lg border border-slate-100 min-h-[48px] items-center focus-within:ring-2 focus-within:ring-blue-100 transition-all";
+            tagContainer.dataset.key = key;
+            tagContainer.dataset.type = 'array';
+            tagContainer.dataset.values = JSON.stringify(val);
+
+            // Input field
+            const input = document.createElement('input');
+            input.className = "bg-transparent text-sm outline-none flex-grow min-w-[150px] p-1 placeholder-slate-400";
+            input.placeholder = "Type & Enter to add...";
+            
+            // Render Chips
+            const renderTags = () => {
+                // Clear old tags (keep input)
+                Array.from(tagContainer.children).forEach(c => { if(c !== input) c.remove(); });
+                
+                const current = JSON.parse(tagContainer.dataset.values || '[]');
+                current.forEach((txt, i) => {
+                    const tag = document.createElement('div');
+                    tag.className = "tag-item bg-white text-slate-700 border border-slate-200 pl-3 pr-1 py-1 rounded-full text-xs font-medium flex items-center gap-1 shadow-sm";
+                    tag.innerHTML = `<span>${txt}</span><button class="w-5 h-5 rounded-full hover:bg-red-100 hover:text-red-500 flex items-center justify-center transition-colors"><i class="fa-solid fa-xmark"></i></button>`;
+                    tag.querySelector('button').onclick = () => {
+                        current.splice(i, 1);
+                        tagContainer.dataset.values = JSON.stringify(current);
+                        renderTags();
+                        markDirty();
+                    };
+                    tagContainer.insertBefore(tag, input);
+                });
+            };
+
+            input.onkeydown = (e) => {
+                if(e.key === 'Enter' && input.value.trim()) {
+                    const current = JSON.parse(tagContainer.dataset.values);
+                    current.push(input.value.trim());
+                    tagContainer.dataset.values = JSON.stringify(current);
+                    input.value = '';
+                    renderTags();
+                    markDirty();
+                } else if(e.key === 'Backspace' && !input.value) {
+                    const current = JSON.parse(tagContainer.dataset.values);
+                    if(current.length > 0) {
+                        current.pop();
+                        tagContainer.dataset.values = JSON.stringify(current);
+                        renderTags();
+                        markDirty();
+                    }
+                }
+            };
+            
+            tagContainer.appendChild(input);
+            renderTags();
+            wrap.appendChild(tagContainer);
+            container.appendChild(wrap);
+        }
+        
+        // 3. OBJECTS (JSON Code Block)
+        else if(typeof val === 'object' && val !== null) {
+            const wrap = document.createElement('div');
+            wrap.className = "bg-slate-50 p-4 rounded-xl border border-slate-200";
+            wrap.innerHTML = `<div class="mb-2"><label class="text-xs font-bold text-slate-500 uppercase"><i class="fa-solid fa-code mr-1"></i> ${key}</label></div>`;
+            
+            const area = document.createElement('textarea');
+            area.className = "w-full text-xs font-mono bg-white border border-slate-300 rounded p-3 text-slate-600 focus:border-blue-500 outline-none";
+            area.rows = 5;
+            area.value = JSON.stringify(val, null, 2);
+            area.dataset.key = key;
+            area.dataset.type = 'json';
+            
+            // Validation Logic
+            area.oninput = (e) => {
+                markDirty();
+                try {
+                    JSON.parse(e.target.value);
+                    e.target.style.borderColor = "#cbd5e1"; // Valid
+                } catch(err) {
+                    e.target.style.borderColor = "#ef4444"; // Invalid
+                }
+            };
+            
+            wrap.appendChild(area);
+            container.appendChild(wrap);
+        }
+    });
+}
+
+function scrapeVisualForm() {
+    const data = {};
+    const container = document.getElementById('view-visual');
+    
+    // Primitives
+    container.querySelectorAll('input:not([data-type]), textarea:not([data-type])').forEach(el => {
+        if(el.dataset.key) data[el.dataset.key] = el.value;
+    });
+    
+    // Arrays
+    container.querySelectorAll('div[data-type="array"]').forEach(el => {
+        data[el.dataset.key] = JSON.parse(el.dataset.values || '[]');
+    });
+    
+    // Objects
+    container.querySelectorAll('textarea[data-type="json"]').forEach(el => {
+        try { data[el.dataset.key] = JSON.parse(el.value); }
+        catch(e) { console.warn("Invalid JSON ignored for", el.dataset.key); }
+    });
+    
+    // Preserve Meta
+    const original = State.db[State.context][State.currentId] || {};
+    data.created = original.created || new Date().toISOString();
+    
+    return data;
+}
+
+// --- TOAST UTILITY ---
+function showToast(title, msg, type = 'success') {
+    const t = document.getElementById('toast');
+    document.getElementById('toast-title').innerText = title;
+    document.getElementById('toast-msg').innerText = msg;
+    
+    const iconDiv = t.querySelector('div');
+    if(type === 'error') {
+        iconDiv.className = "w-8 h-8 rounded-full bg-red-500/20 flex items-center justify-center text-red-400";
+        iconDiv.innerHTML = '<i class="fa-solid fa-circle-exclamation"></i>';
+    } else {
+        iconDiv.className = "w-8 h-8 rounded-full bg-emerald-500/20 flex items-center justify-center text-emerald-400";
+        iconDiv.innerHTML = '<i class="fa-solid fa-check"></i>';
+    }
+    
+    t.classList.remove('translate-y-24', 'opacity-0');
+    setTimeout(() => t.classList.add('translate-y-24', 'opacity-0'), 3000);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,181 @@
+[
+  {
+    "id": "crcl-calc",
+    "funcName": "calculateCrCl",
+    "title": "Creatinine Clearance",
+    "desc": "Cockcroft-Gault Equation for renal dosing.",
+    "icon": "fa-kidney",
+    "color": "blue",
+    "inputs": [
+      { "id": "crcl-gender", "label": "Gender", "type": "select", "options": ["Male", "Female"] },
+      { "id": "crcl-age", "label": "Age (years)", "type": "number", "placeholder": "e.g. 65" },
+      { "id": "crcl-weight", "label": "Weight (kg)", "type": "number", "placeholder": "e.g. 70" },
+      { "id": "crcl-scr", "label": "Serum Cr (mg/dL)", "type": "number", "step": "0.1", "placeholder": "e.g. 1.2" }
+    ],
+    "resultId": "crcl-result",
+    "resultValueId": "crcl-value",
+    "unit": "mL/min"
+  },
+  {
+    "id": "bsa-calc",
+    "funcName": "calculateBSA",
+    "title": "Body Surface Area (BSA)",
+    "desc": "Mosteller formula for chemotherapy/fluid dosing.",
+    "icon": "fa-ruler-combined",
+    "color": "purple",
+    "inputs": [
+      { "id": "bsa-height", "label": "Height (cm)", "type": "number", "placeholder": "e.g. 175" },
+      { "id": "bsa-weight", "label": "Weight (kg)", "type": "number", "placeholder": "e.g. 80" }
+    ],
+    "resultId": "bsa-result",
+    "resultValueId": "bsa-value",
+    "unit": "m²"
+  },
+  {
+    "id": "peds-calc",
+    "funcName": "calculatePeds",
+    "title": "Weight-Based Dosage",
+    "desc": "Essential for pediatric dosing safety.",
+    "icon": "fa-baby",
+    "color": "pink",
+    "inputs": [
+      { "id": "peds-weight", "label": "Patient Weight (kg)", "type": "number", "step": "0.1", "placeholder": "e.g. 12.5" },
+      { "id": "peds-target", "label": "Target Dose (mg/kg/day)", "type": "number", "step": "0.1", "placeholder": "e.g. 45" },
+      { "id": "peds-freq", "label": "Frequency", "type": "select", "options": [{"val":1,"txt":"Once daily (QD)"},{"val":2,"txt":"Twice daily (BID)"},{"val":3,"txt":"Three times (TID)"},{"val":4,"txt":"Four times (QID)"}] }
+    ],
+    "resultId": "peds-result",
+    "customResult": true
+  },
+  {
+    "id": "calcium-calc",
+    "funcName": "calculateCalcium",
+    "title": "Corrected Calcium",
+    "desc": "Adjustment for hypoalbuminemia.",
+    "icon": "fa-bone",
+    "color": "green",
+    "inputs": [
+      { "id": "calc-serum", "label": "Serum Calcium (mg/dL)", "type": "number", "step": "0.1", "placeholder": "e.g. 7.5" },
+      { "id": "calc-albumin", "label": "Serum Albumin (g/dL)", "type": "number", "step": "0.1", "placeholder": "e.g. 2.5" }
+    ],
+    "resultId": "calc-result",
+    "resultValueId": "calc-value",
+    "unit": "mg/dL"
+  },
+  {
+    "id": "bmi-calc",
+    "funcName": "calculateBMI",
+    "title": "BMI Calculator",
+    "desc": "Body Mass Index for nutritional assessment.",
+    "icon": "fa-weight-scale",
+    "color": "yellow",
+    "inputs": [
+      { "id": "bmi-height", "label": "Height (cm)", "type": "number", "placeholder": "e.g. 175" },
+      { "id": "bmi-weight", "label": "Weight (kg)", "type": "number", "placeholder": "e.g. 80" }
+    ],
+    "resultId": "bmi-result",
+    "customResult": true
+  },
+  {
+    "id": "ibw-calc",
+    "funcName": "calculateIBW",
+    "title": "Ideal Body Weight",
+    "desc": "Devine formula for dosing aminoglycosides etc.",
+    "icon": "fa-person",
+    "color": "indigo",
+    "inputs": [
+      { "id": "ibw-gender", "label": "Gender", "type": "select", "options": ["Male", "Female"] },
+      { "id": "ibw-height", "label": "Height (cm)", "type": "number", "placeholder": "e.g. 170" }
+    ],
+    "resultId": "ibw-result",
+    "resultValueId": "ibw-value",
+    "unit": "kg"
+  },
+  {
+    "id": "anc-calc",
+    "funcName": "calculateANC",
+    "title": "Absolute Neutrophil Count",
+    "desc": "For monitoring neutropenia risks.",
+    "icon": "fa-droplet",
+    "color": "red",
+    "inputs": [
+      { "id": "anc-wbc", "label": "WBC (x 10³/µL)", "type": "number", "step": "0.1", "placeholder": "e.g. 4.5" },
+      { "id": "anc-segs", "label": "Segs (%)", "type": "number", "placeholder": "e.g. 40" },
+      { "id": "anc-bands", "label": "Bands (%)", "type": "number", "placeholder": "e.g. 2" }
+    ],
+    "resultId": "anc-result",
+    "resultValueId": "anc-value",
+    "unit": "cells/µL"
+  },
+  {
+    "id": "pheny-calc",
+    "funcName": "calculatePheny",
+    "title": "Corrected Phenytoin",
+    "desc": "Adjustment for low albumin levels.",
+    "icon": "fa-vial",
+    "color": "teal",
+    "inputs": [
+      { "id": "pheny-level", "label": "Measured Phenytoin", "type": "number", "step": "0.1", "placeholder": "e.g. 7.0" },
+      { "id": "pheny-albumin", "label": "Serum Albumin (g/dL)", "type": "number", "step": "0.1", "placeholder": "e.g. 2.5" }
+    ],
+    "resultId": "pheny-result",
+    "resultValueId": "pheny-value",
+    "unit": "mcg/mL"
+  },{
+    "id": "egfr-calc",
+    "funcName": "calculateEGFR",
+    "title": "eGFR (CKD-EPI 2021)",
+    "desc": "Estimated Glomerular Filtration Rate (Creatinine-based).",
+    "icon": "fa-filter",
+    "color": "teal",
+    "inputs": [
+      { "id": "egfr-gender", "label": "Gender", "type": "select", "options": ["Male", "Female"] },
+      { "id": "egfr-age", "label": "Age", "type": "number", "placeholder": "e.g. 55" },
+      { "id": "egfr-scr", "label": "Serum Cr (mg/dL)", "type": "number", "step": "0.1", "placeholder": "e.g. 1.1" }
+    ],
+    "resultId": "egfr-result",
+    "resultValueId": "egfr-value",
+    "unit": "mL/min/1.73m²"
+  },
+  {
+    "id": "chad-calc",
+    "funcName": "calculateChad",
+    "title": "CHA₂DS₂-VASc Score",
+    "desc": "Stroke risk stratification in Atrial Fibrillation.",
+    "icon": "fa-heart-pulse",
+    "color": "red",
+    "inputs": [
+      { "id": "chad-age", "label": "Age Category", "type": "select", "options": [{"val":0,"txt":"< 65 years"},{"val":1,"txt":"65-74 years"},{"val":2,"txt":">= 75 years"}] },
+      { "id": "chad-sex", "label": "Sex", "type": "select", "options": [{"val":0,"txt":"Male"},{"val":1,"txt":"Female"}] },
+      { "id": "chad-chf", "label": "CHF History", "type": "select", "options": [{"val":0,"txt":"No"},{"val":1,"txt":"Yes"}] },
+      { "id": "chad-htn", "label": "Hypertension", "type": "select", "options": [{"val":0,"txt":"No"},{"val":1,"txt":"Yes"}] },
+      { "id": "chad-stroke", "label": "Stroke/TIA/Thromboembolism", "type": "select", "options": [{"val":0,"txt":"No"},{"val":2,"txt":"Yes"}] },
+      { "id": "chad-vasc", "label": "Vascular Disease (MI, PAD)", "type": "select", "options": [{"val":0,"txt":"No"},{"val":1,"txt":"Yes"}] },
+      { "id": "chad-dm", "label": "Diabetes", "type": "select", "options": [{"val":0,"txt":"No"},{"val":1,"txt":"Yes"}] }
+    ],
+    "resultId": "chad-result",
+    "resultValueId": "chad-value",
+    "unit": "points"
+  },
+  {
+    "id": "hasbled-calc",
+    "funcName": "calculateHasbled",
+    "title": "HAS-BLED Score",
+    "desc": "Bleeding risk in Atrial Fibrillation.",
+    "icon": "fa-droplet-slash",
+    "color": "orange",
+    "inputs": [
+      { "id": "has-htn", "label": "Uncontrolled Hypertension (>160)", "type": "select", "options": [{"val":0,"txt":"No"},{"val":1,"txt":"Yes"}] },
+      { "id": "has-renal", "label": "Abnormal Renal Function", "type": "select", "options": [{"val":0,"txt":"No"},{"val":1,"txt":"Yes"}] },
+      { "id": "has-liver", "label": "Abnormal Liver Function", "type": "select", "options": [{"val":0,"txt":"No"},{"val":1,"txt":"Yes"}] },
+      { "id": "has-stroke", "label": "Stroke History", "type": "select", "options": [{"val":0,"txt":"No"},{"val":1,"txt":"Yes"}] },
+      { "id": "has-bleed", "label": "Bleeding History / Predisposition", "type": "select", "options": [{"val":0,"txt":"No"},{"val":1,"txt":"Yes"}] },
+      { "id": "has-inr", "label": "Labile INRs (if on Warfarin)", "type": "select", "options": [{"val":0,"txt":"No"},{"val":1,"txt":"Yes"}] },
+      { "id": "has-elderly", "label": "Elderly (> 65)", "type": "select", "options": [{"val":0,"txt":"No"},{"val":1,"txt":"Yes"}] },
+      { "id": "has-drugs", "label": "Drugs (Antiplatelets/NSAIDs)", "type": "select", "options": [{"val":0,"txt":"No"},{"val":1,"txt":"Yes"}] },
+      { "id": "has-alcohol", "label": "Alcohol Excess", "type": "select", "options": [{"val":0,"txt":"No"},{"val":1,"txt":"Yes"}] }
+    ],
+    "resultId": "has-result",
+    "resultValueId": "has-value",
+    "unit": "points"
+  }
+]
